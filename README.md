@@ -19,9 +19,6 @@
 | **Expanded Industries** | WMF Industries — https://github.com/WMF-Industries/ExpandedIndustries | Часть спрайтов/идей, унаследованных через CoMbInAtIoN (см. README старого мода). |
 | **More Conveyors** | pseudocoffee — https://github.com/pseudocoffee/more-conveyors | Идеи и спрайты конвейеров/логистики, унаследованные через CoMbInAtIoN. |
 
-### Отдельные заимствования из ванильной игры
-- Перекрашенные ванильные спрайты (например, `oxygen.png` → жидкий гелий после переработки, стены из радолита на основе `lead-wall`), ванильные эффекты/звуки/жидкости (`water`, `slag`, `oil`, `cryofluid`), классы Mindustry/Arc.
-
 > Если вы автор одного из модов и хотите изменить/убрать упоминание или контент — создайте issue в этом репозитории.
 
 ## Структура проекта
