@@ -5,16 +5,10 @@
     "health":  95,
     "speed":  0.12,
     "displayedSpeed":  16.5,
-    "requirements":  [
-                         {
-                             "item":  "graphite",
-                             "amount":  1
-                         },
-                         {
-                             "item":  "titanium",
-                             "amount":  1
-                         }
-                     ],
+    "requirements": [
+        "graphite/2",
+        "titanium/2"
+    ],
     "category":  "distribution",
     "buildVisibility":  "shown",
     "shownPlanets":  [

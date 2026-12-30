@@ -52,9 +52,16 @@
                      ]
                  ],
     "category":  "units",
-    "requirements":  [
-
-                     ],
+    "requirements": [
+        "copper/500",
+        "lead/400",
+        "titanium/350",
+        "plastanium/250",
+        "phase-fabric/200",
+        "tungsten/120",
+        "dushno-superconductor/100",
+        "dushno-uranium-235/80"
+    ],
     "buildVisibility":  "shown",
     "shownPlanets":  [
                          "serpulo"

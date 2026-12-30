@@ -203,7 +203,14 @@
     "shownPlanets":  [
                          "serpulo"
                      ],
-    "requirements":  [
-
-                     ]
+    "requirements": [
+        "copper/200",
+        "lead/150",
+        "titanium/150",
+        "silicon/120",
+        "plastanium/100",
+        "surge-alloy/80",
+        "phase-fabric/50",
+        "dushno-uranium-238/60"
+    ]
 }

@@ -7,7 +7,13 @@
   "unitCapModifier": 48,
   "unitType": "dushno-lambda",
   "thrusterLength": 10,
-  "requirements": [],
+  "requirements": [
+        "copper/300",
+        "lead/250",
+        "titanium/200",
+        "silicon/150",
+        "plastanium/100"
+    ],
   "buildVisibility": "shown",
   "shownPlanets": ["serpulo"],
   "category": "effect"

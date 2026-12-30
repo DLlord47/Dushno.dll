@@ -55,7 +55,7 @@ public class DushnoBlocks{
 
     private static void loadProduction(){
         aluminiumSmelter = new GenericCrafter("aluminium-smelter"){{
-            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with());
+            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with(Items.copper, 60, Items.lead, 50, Items.graphite, 30));
             shownPlanets.add(Planets.serpulo);
             size = 3;
             craftTime = 60f;
@@ -70,7 +70,7 @@ public class DushnoBlocks{
         }};
 
         aluminiumAlloySmelter = new GenericCrafter("aluminium-alloy-smelter"){{
-            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with());
+            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with(Items.copper, 80, Items.lead, 60, DushnoItems.aluminium, 40, Items.silicon, 30));
             shownPlanets.add(Planets.serpulo);
             size = 3;
             craftTime = 90f;
@@ -91,7 +91,7 @@ public class DushnoBlocks{
         }};
 
         lithiumSeparator = new GenericCrafter("lithium-separator"){{
-            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with());
+            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with(Items.copper, 100, Items.lead, 80, Items.silicon, 40, Items.metaglass, 50));
             shownPlanets.add(Planets.serpulo);
             size = 3;
             craftTime = 90f;
@@ -110,7 +110,7 @@ public class DushnoBlocks{
         }};
 
         uraniumEnricher = new GenericCrafter("uranium-enricher"){{
-            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with());
+            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with(Items.copper, 150, Items.lead, 120, Items.titanium, 100, Items.silicon, 80, Items.plastanium, 60, Items.tungsten, 40));
             shownPlanets.add(Planets.serpulo);
             size = 2;
             craftTime = 120f;
@@ -124,7 +124,7 @@ public class DushnoBlocks{
         }};
 
         plutoniumBreeder = new GenericCrafter("plutonium-breeder"){{
-            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with());
+            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with(Items.copper, 180, Items.lead, 150, Items.titanium, 120, Items.silicon, 100, Items.tungsten, 60, DushnoItems.uranium238, 100));
             shownPlanets.add(Planets.serpulo);
             size = 2;
             craftTime = 180f;
@@ -142,7 +142,7 @@ public class DushnoBlocks{
         }};
 
         carbonLoom = new GenericCrafter("carbon-loom"){{
-            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with());
+            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with(Items.copper, 120, Items.lead, 100, Items.titanium, 80, Items.plastanium, 60, Items.graphite, 50));
             shownPlanets.add(Planets.serpulo);
             size = 4;
             craftTime = 90f;
@@ -163,7 +163,7 @@ public class DushnoBlocks{
         }};
 
         conductorPress = new GenericCrafter("conductor-press"){{
-            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with());
+            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with(Items.copper, 120, Items.lead, 100, Items.titanium, 80, Items.silicon, 60, Items.plastanium, 40));
             shownPlanets.add(Planets.serpulo);
             size = 3;
             craftTime = 60f;
@@ -184,7 +184,7 @@ public class DushnoBlocks{
         }};
 
         superconductorFabricator = new GenericCrafter("superconductor-fabricator"){{
-            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with());
+            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with(Items.copper, 150, Items.lead, 120, Items.titanium, 100, Items.silicon, 80, Items.plastanium, 60, Items.graphite, 60));
             shownPlanets.add(Planets.serpulo);
             size = 3;
             craftTime = 120f;
@@ -201,7 +201,7 @@ public class DushnoBlocks{
         }};
 
         oxygenLiquefier = new GenericCrafter("oxygen-liquefier"){{
-            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with());
+            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with(Items.copper, 80, Items.lead, 60, Items.silicon, 40, Items.metaglass, 30));
             shownPlanets.add(Planets.serpulo);
             size = 2;
             craftTime = 60f;
@@ -220,7 +220,7 @@ public class DushnoBlocks{
 
         // Early, weak source of gaseous helium: trace extraction from water.
         heliumExtractor = new GenericCrafter("helium-extractor"){{
-            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with());
+            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with(Items.copper, 100, Items.lead, 80, Items.silicon, 50, Items.metaglass, 40));
             shownPlanets.add(Planets.serpulo);
             size = 3;
             craftTime = 60f;
@@ -239,7 +239,7 @@ public class DushnoBlocks{
 
         // Liquefaction of gaseous helium with cryofluid: He(gas) + cryofluid -> liquid helium.
         heliumSeparator = new GenericCrafter("helium-separator"){{
-            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with());
+            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with(Items.copper, 120, Items.lead, 100, Items.titanium, 80, Items.silicon, 60, Items.plastanium, 40));
             shownPlanets.add(Planets.serpulo);
             size = 3;
             craftTime = 60f;
@@ -256,7 +256,7 @@ public class DushnoBlocks{
         }};
 
         quartzSeparator = new GenericCrafter("quartz-separator"){{
-            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with());
+            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with(Items.copper, 50, Items.lead, 40));
             shownPlanets.add(Planets.serpulo);
             size = 1;
             craftTime = 40f;
@@ -282,7 +282,7 @@ public class DushnoBlocks{
 
         // Composite press (stage 4): conductive plate + reinforced glass.
         compositePress = new MultiCrafter("composite-press"){{
-            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with());
+            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with(Items.copper, 100, Items.lead, 80, Items.silicon, 60, Items.metaglass, 50));
             shownPlanets.add(Planets.serpulo);
             size = 3;
             itemCapacity = 30;
@@ -317,7 +317,7 @@ public class DushnoBlocks{
 
         // Thermopress (stage 5): thermoshield + conductive panel.
         thermopress = new MultiCrafter("thermopress"){{
-            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with());
+            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with(Items.copper, 180, Items.lead, 150, Items.titanium, 120, Items.plastanium, 100, DushnoItems.carbonFiber, 40, Items.tungsten, 60));
             shownPlanets.add(Planets.serpulo);
             size = 4;
             itemCapacity = 40;
@@ -349,7 +349,7 @@ public class DushnoBlocks{
 
         // Radiation press (stage 6): radolite.
         radiationPress = new MultiCrafter("radiation-press"){{
-            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with());
+            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with(Items.copper, 150, Items.lead, 120, Items.titanium, 100, Items.plastanium, 80, Items.metaglass, 60));
             shownPlanets.add(Planets.serpulo);
             size = 3;
             itemCapacity = 30;
@@ -417,14 +417,14 @@ public class DushnoBlocks{
     private static void loadDistribution(){
         // New Horizon link logic: links in any direction within range, up to 3 incoming links.
         adaptBridge = new AdaptItemBridge("adapt-bridge"){{
-            requirements(Category.distribution, BuildVisibility.shown, ItemStack.with());
+            requirements(Category.distribution, BuildVisibility.shown, ItemStack.with(Items.copper, 50, Items.lead, 40));
             shownPlanets.add(Planets.serpulo);
             size = 1;
         }};
 
         // Old mod StackBridge class: stack transport and dumping.
         stackBridge = new StackBridge("stack-bridge"){{
-            requirements(Category.distribution, BuildVisibility.shown, ItemStack.with());
+            requirements(Category.distribution, BuildVisibility.shown, ItemStack.with(Items.copper, 60, Items.lead, 50, Items.graphite, 30));
             shownPlanets.add(Planets.serpulo);
             size = 1;
             range = 6;

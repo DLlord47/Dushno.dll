@@ -5,16 +5,11 @@
     "health":  300,
     "speed":  0.34,
     "displayedSpeed":  44,
-    "requirements":  [
-                         {
-                             "item":  "titanium",
-                             "amount":  5
-                         },
-                         {
-                             "item":  "surge-alloy",
-                             "amount":  3
-                         }
-                     ],
+    "requirements": [
+        "titanium/6",
+        "surge-alloy/6",
+        "dushno-thermoshield/3"
+    ],
     "category":  "distribution",
     "buildVisibility":  "shown",
     "shownPlanets":  [

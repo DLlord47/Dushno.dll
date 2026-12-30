@@ -23,7 +23,7 @@ public class DushnoUpgrades{
     public static void load(){
         // Replaces the vanilla Multi Press: 4 graphite per 45 ticks.
         graphiteCompressor = new GenericCrafter("graphite-compressor"){{
-            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with());
+            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with(Items.copper, 60, Items.lead, 50));
             shownPlanets.add(Planets.serpulo);
             size = 4;
             craftTime = 45f;
@@ -40,7 +40,7 @@ public class DushnoUpgrades{
 
         // Replaces the vanilla Silicon Smelter: 16 silicon per craft, scales with heat.
         siliconFabricator = new GenericCrafter("silicon-fabricator"){{
-            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with());
+            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with(Items.copper, 80, Items.lead, 60, Items.graphite, 40, Items.metaglass, 30));
             shownPlanets.add(Planets.serpulo);
             size = 4;
             craftTime = 90f;
@@ -58,7 +58,7 @@ public class DushnoUpgrades{
 
         // Replaces the vanilla Kiln: 8 metaglass per craft.
         metaglassFabricator = new GenericCrafter("metaglass-fabricator"){{
-            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with());
+            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with(Items.copper, 60, Items.lead, 50, Items.graphite, 30));
             shownPlanets.add(Planets.serpulo);
             size = 3;
             craftTime = 60f;
@@ -77,7 +77,7 @@ public class DushnoUpgrades{
 
         // Replaces the vanilla Plastanium Compressor: 3 plastanium per craft, boosted by oil tiles.
         plastaniumCondenser = new AttributeCrafter("plastanium-condenser"){{
-            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with());
+            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with(Items.copper, 120, Items.lead, 100, Items.titanium, 80, Items.silicon, 50, Items.metaglass, 40));
             shownPlanets.add(Planets.serpulo);
             size = 3;
             health = 530;
@@ -98,7 +98,7 @@ public class DushnoUpgrades{
 
         // Replaces the vanilla Cryofluid Mixer (small version): 30 cryofluid/s.
         cryofluidStirrer = new GenericCrafter("cryofluid-stirrer"){{
-            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with());
+            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with(Items.copper, 100, Items.lead, 80, Items.titanium, 60, Items.silicon, 50));
             shownPlanets.add(Planets.serpulo);
             size = 3;
             craftTime = 90f;
@@ -121,7 +121,7 @@ public class DushnoUpgrades{
 
         // Replaces the vanilla Cryofluid Mixer (large version): 60 cryofluid/s.
         cryofluidPlant = new GenericCrafter("cryofluid-plant"){{
-            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with());
+            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with(Items.copper, 120, Items.lead, 100, Items.titanium, 80, Items.silicon, 50));
             shownPlanets.add(Planets.serpulo);
             size = 4;
             craftTime = 90f;
@@ -144,7 +144,7 @@ public class DushnoUpgrades{
 
         // Replaces the vanilla Coal Centrifuge: 3 coal per 30 ticks.
         oilCrystallizer = new GenericCrafter("oil-crystallizer"){{
-            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with());
+            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with(Items.copper, 100, Items.lead, 80, Items.graphite, 50, Items.titanium, 40, Items.silicon, 30));
             shownPlanets.add(Planets.serpulo);
             size = 3;
             craftTime = 30f;
@@ -159,7 +159,7 @@ public class DushnoUpgrades{
 
         // Replaces the vanilla Disassembler (scrap source for the aluminium chain).
         scrapper = new GenericCrafter("scrapper"){{
-            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with());
+            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with(Items.copper, 40, Items.lead, 30));
             shownPlanets.add(Planets.serpulo);
             size = 2;
             craftTime = 30f;
@@ -181,7 +181,7 @@ public class DushnoUpgrades{
 
         // Replaces the vanilla Pyratite Mixer: 4 pyratite per craft, slag-heated.
         pyratiteCentrifuge = new GenericCrafter("pyratite-centrifuge"){{
-            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with());
+            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with(Items.copper, 70, Items.lead, 60, Items.graphite, 30));
             shownPlanets.add(Planets.serpulo);
             size = 3;
             craftTime = 60f;
@@ -198,7 +198,7 @@ public class DushnoUpgrades{
 
         // Replaces the vanilla Blast Mixer: 6 blast compound per craft.
         blastCentrifuge = new GenericCrafter("blast-centrifuge"){{
-            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with());
+            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with(Items.copper, 100, Items.lead, 80, Items.graphite, 40, Items.titanium, 30, Items.metaglass, 20));
             shownPlanets.add(Planets.serpulo);
             size = 3;
             craftTime = 90f;

@@ -1,0 +1,133 @@
+# Баланс стоимостей построек (рабочая версия)
+
+Основано на `баланс.txt` из `D:\homework`, с исправлениями под фактическое содержимое мода и семь этапов прогрессии. Все цены — стоимость постройки одного блока (не путать с рецептами переработки — они в `docs/resources.md`).
+
+## Принятые решения
+
+- **Торий — эндгейм-ресурс.** В ценах блоков этапов 1–6 торий не используется (кроме старых логистических блоков, см. ниже). Ванильные `disassembler` (торий→уран-238 в цене), `phase-weaver` (торий→уран-238 в цене и уран-235 в рецепте) уже переопределены; у `surge-smelter` торий в цене заменён на титан (70), чтобы импульсный сплав был доступен с этапа 3–4.
+- **Золото доступно с этапа 3 (титан):** в ванильный `separator` (переработка шлака: медь 5, свинец 3, графит 2, титан 2) добавлено золото с весом 1 — шанс 1/13 ≈ 7.7%. Наш «Шлаковый сепаратор» (`dismantler`) даёт золото 5/93 и доступен с этапа 4.
+- **Фазовая ткань** — этап 6 (уран): `phase-weaver` требует уран-235; `phase-loom` (улучшенная, 4 ткани за крафт) требует торий в рецепте и стоит на этапе 6–7. Все блоки, требующие фазовую ткань в цене, отнесены к этапу 6–7. Исключение — шансовый дроп фазовой ткани из `dismantler` (этап 4, 10/93).
+- **Импульсный сплав** — доступен с этапа 3–4 (после замены тория в цене `surge-smelter`).
+- **Endgame-блоки** (по указанию пользователя): `Advancer Reconstructor`, `Fear`, `Uprise`, `Breakthrough`, `Phantom` — без ограничений по ресурсам, цены с фазовой тканью/вольфрамом/ураном.
+- **Улучшенные ванильные заводы** (`oil-crystallizer`, `blast-centrifuge`, `cryofluid-stirrer`, `plastanium-condenser` и др.) идут позже ванильных аналогов: `oil-crystallizer` и `blast-centrifuge` — этап 3 (титан), `cryofluid-stirrer` — один блок на этапе 3 (дубль из ИИ-таблицы убран).
+- **Старая логистика (22/33/44 и пачки)** — будет переработана на композиты отдельным этапом; сейчас у существующих старых блоков поправлены только явно сломанные цены (стеклянный/импульсный конвейеры, `unarmored`, `thorium-conveyor`, `armored-copper`, `DushnoLogistics`), остальные старые цены (в основном с торием) оставлены до этапа конвейеров.
+
+## Этап 1. База (без кремния и титана)
+
+| Блок | Стоимость |
+|---|---|
+| Scrapper (`scrapper`) | Cu 40, Pb 30 |
+| Quartz Separator (`quartz-separator`) | Cu 50, Pb 40 |
+| Graphite Compressor (`graphite-compressor`) | Cu 60, Pb 50 |
+| Metaglass Fabricator (`metaglass-fabricator`) | Cu 60, Pb 50, Gr 30 |
+| Aluminium Smelter (`aluminium-smelter`) | Cu 60, Pb 50, Gr 30 |
+| Pyratite Centrifuge (`pyratite-centrifuge`) | Cu 70, Pb 60, Gr 30 |
+| Steam Turbine (`steam-turbine`) | Cu 80, Pb 60, Gr 40, Mg 30 |
+| Adapt Bridge (`adapt-bridge`) | Cu 50, Pb 40 |
+| Stack Bridge (`stack-bridge`) | Cu 60, Pb 50, Gr 30 |
+| Lead Wall (`lead-wall`) | Pb 6 |
+| Large Lead Wall (`large-lead-wall`) | Pb 24 |
+| Core Fragment (`core-frag`) | Cu 100, Pb 80 |
+| Micro Unloader (`micro-unloader`) | Cu 22, Pb 5, Gr 5 |
+
+## Этап 2. Кремний
+
+| Блок | Стоимость |
+|---|---|
+| Silicon Fabricator (`silicon-fabricator`) | Cu 80, Pb 60, Gr 40, Mg 30 |
+| Aluminium Alloy Smelter (`aluminium-alloy-smelter`) | Cu 80, Pb 60, Al 40, Si 30 |
+| Oxygen Liquefier (`oxygen-liquefier`) | Cu 80, Pb 60, Si 40, Mg 30 |
+| Lithium Separator (`lithium-separator`) | Cu 100, Pb 80, Si 40, Mg 50 |
+| Helium Extractor (`helium-extractor`) | Cu 100, Pb 80, Si 50, Mg 40 |
+| Composite Press (`composite-press`) | Cu 100, Pb 80, Si 60, Mg 50 |
+| Mass Launcher (`mass-launcher`) | Cu 100, Pb 80, Si 60, Mg 40 |
+| Mini Accelerator (`mini-driver`) | Cu 80, Pb 60, Si 40, Al 30 |
+
+## Этап 3. Титан
+
+| Блок | Стоимость |
+|---|---|
+| Cryofluid Stirrer (`cryofluid-stirrer`) | Cu 100, Pb 80, Ti 60, Si 50 |
+| Cryofluid Plant (`cryofluid-plant`) | Cu 120, Pb 100, Ti 80, Si 50 |
+| Oil Crystallizer (`oil-crystallizer`) | Cu 100, Pb 80, Gr 50, Ti 40, Si 30 |
+| Blast Centrifuge (`blast-centrifuge`) | Cu 100, Pb 80, Gr 40, Ti 30, Mg 20 |
+| Plastanium Condenser (`plastanium-condenser`) | Cu 120, Pb 100, Ti 80, Si 50, Mg 40 |
+| Deuterium Extractor (`deuterium-extractor`) | Cu 120, Pb 100, Ti 60, Si 50, Mg 40 |
+| Large Payload Conveyor (`large-payload-conveyor`) | Cu 100, Pb 80, Ti 60, Gr 50 |
+| Large Payload Router (`large-payload-router`) | Cu 100, Pb 80, Ti 60, Gr 60 |
+
+## Этап 4. Нефть, пластан, углепластик, золото
+
+| Блок | Стоимость |
+|---|---|
+| Slag Extractor (`slag-extractor`) | Cu 150, Pb 120, Gr 100, Si 80, Mg 60 |
+| Carbon Loom (`carbon-loom`) | Cu 120, Pb 100, Ti 80, Pl 60, Gr 50 |
+| Conductor Press (`conductor-press`) | Cu 120, Pb 100, Ti 80, Si 60, Pl 40 |
+| Helium Liquefier (`helium-separator`) | Cu 120, Pb 100, Ti 80, Si 60, Pl 40 |
+| Superconductor Fabricator (`superconductor-fabricator`) | Cu 150, Pb 120, Ti 100, Si 80, Pl 60, Gr 60 |
+| Radiation Press (`radiation-press`) | Cu 150, Pb 120, Ti 100, Pl 80, Mg 60 |
+| Slag Separator (`dismantler`) | Cu 150, Pb 120, Ti 150, Si 120, Pl 80, Gr 100 |
+| Radolite Wall (`radolite-wall`) | RS 4 |
+| Large Radolite Wall (`large-radolite-wall`) | RS 16 |
+| Augur (`augur`) | Cu 180, Pb 150, Ti 120, Si 100, Pl 80, Su 60 |
+| Core Quadrant (`core-quadrant`) | Cu 300, Pb 250, Ti 200, Si 150, Pl 100 |
+
+## Этап 5. Вольфрам и кинетический сплав
+
+| Блок | Стоимость |
+|---|---|
+| Thermopress (`thermopress`) | Cu 180, Pb 150, Ti 120, Pl 100, CF 40, W 60 |
+| Overclocked Drill (`overclocked-drill`) | Cu 150, Pb 120, Ti 120, Si 100, Pl 80, W 60, Su 40 |
+| Tungsten Conveyor (`tungsten-conveyor`) | Gr 4, W 2 (старая цена, блок будет переработан) |
+
+## Этап 6. Уран
+
+| Блок | Стоимость |
+|---|---|
+| Uranium Enricher (`uranium-enricher`) | Cu 150, Pb 120, Ti 100, Si 80, Pl 60, W 40 |
+| Plutonium Breeder (`plutonium-breeder`) | Cu 180, Pb 150, Ti 120, Si 100, W 60, U-238 100 |
+| Nuclear Reactor (`radioactive-reactor`) | Cu 200, Pb 150, Ti 150, Si 100, Pl 100, U-238 80 |
+| Plasma Reactor (`plasma-reactor`) | Cu 300, Pb 250, Ti 200, Pl 150, Su 150, Ph 100, W 80 |
+| Plasma Turbine (`plasma-turbine`) | Cu 200, Pb 150, Ti 120, Si 100, Su 80, W 50 |
+| Dread (`dread`) | Cu 350, Pb 300, Ti 250, Si 200, Pl 180, Su 150, W 100, U-238 80 |
+
+## Этап 7. Эндгейм (торий, дейтерий, тритий, суперпроводник)
+
+| Блок | Стоимость |
+|---|---|
+| Phase Loom (`phase-loom`) | Cu 180, Pb 150, Ti 120, Si 150, Pl 100, U-238 80 (рецепт — с торием) |
+| Tritium Breeder (`tritium-breeder`) | Cu 200, Pb 150, Ti 150, Pl 100, Li 80, U-235 40 |
+| Fusion Reactor (`fusion-reactor`) | Cu 400, Pb 300, Ti 250, Pl 200, Ph 150, SC 100, U-235 80 |
+| Advancer Reconstructor (`advancer-reconstructor`) | Cu 400, Pb 300, Ti 300, Si 250, Pl 200, Su 150, Ph 80, W 80 |
+| Placeholder Reconstructor (`placeholder-reconstructor`) | Cu 500, Pb 400, Ti 350, Pl 250, Ph 200, W 120, SC 100, U-235 80 |
+| Breakthrough (`breakthrough`) | Cu 250, Pb 200, Ti 200, Si 150, Pl 120, Su 120, Ph 60, W 80 |
+| Phantom (`phantom`) | Cu 200, Pb 150, Ti 150, Si 120, Pl 100, Su 80, Ph 50, U-238 60 |
+| Fear (`fear`) | Cu 400, Pb 300, Ti 250, Si 180, Pl 180, Su 150, Ph 60, W 80 |
+| Uprise (`uprise`) | Cu 400, Pb 300, Ti 250, Si 200, Pl 180, Su 150, Ph 80, W 80 |
+| Divinity Core (`divinity-core`) | Cu 1000, Pb 800, Ti 600, Pl 500, Ph 400, W 300, SC 200, Pu 100 |
+
+## Изменённая старая логистика (до этапа композитов)
+
+| Блок | Стоимость |
+|---|---|
+| Armored Copper Conveyor | Cu 4, Pb 4 |
+| Unarmored Conveyor | Gr 2, Ti 2 |
+| Thorium Conveyor | Gr 2, Ti 3, Th 2 |
+| Glass Conveyor (33) | Pb 4, RG 4, CPanel 2 |
+| Surge Alloy Conveyor (44) | Ti 4, Su 4, TSh 2 |
+| Armored Surge Alloy Conveyor (44) | Ti 6, Su 6, TSh 3 |
+| Uranium Conveyor (`uranium-conveyor`) | Si 3, Pl 2, U-238 1 |
+| Surge Alloy Rail (`surge-alloy-rail`) | Si 4, Pl 4, Ti 2, Su 2 |
+| Uranium Bridge (`uranium-bridge`) | Si 12, Pl 6, U-238 8 |
+| Thorium Bridge (`thorium-bridge`) | Si 10, Pb 10, U-238 8 |
+| Uranium Bridge Conduit (`uranium-bridge-conduit`) | Mg 8, Gr 6, U-238 4 |
+
+Остальные старые блоки логистики (ториевые роутеры/сортировщики/ворота/жидкостные блоки, `quant-conveyor`, `liquid-*` и т.д.) пока сохраняют прежние цены и будут пересмотрены вместе с композитами для конвейеров (22/33/44, пачки 20/30/50).
+
+## Проверка зависимостей
+
+- Все цены этапов 1–2 не содержат Si/Ti/Pl/Ph/Th/U (кроме этапа 2, где кремний уже доступен).
+- Этап 3 использует Ti (доступен после `silicon-fabricator` + переработки титановой руды); `plastanium-condenser` требует нефть — она есть через `spore-press` (Si+Pb) с этапа 2.
+- Золото для этапа 4 (`conductor-press`, `composite-press` рецепт пластины, `thermopress` рецепт панели) доступно с этапа 3 из ванильного `separator`.
+- Импульсный сплав для этапа 4 (`augur`, `surge-rail-bridge`) доступен с этапа 3–4 после замены тория в цене `surge-smelter` на титан.
+- Фазовая ткань в ценах появляется только на этапе 6–7 (и как шансовый дроп из `dismantler`).

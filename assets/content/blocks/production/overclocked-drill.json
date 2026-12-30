@@ -16,7 +16,15 @@
   "liquidCapacity": 10,
   "envDisabled": 16,
   "consumes": {"power": 6, "liquid": {"liquid": "cryofluid", "amount": 0.1}},
-  "requirements": ["graphite/350", "silicon/600", "thorium/150", "phase-fabric/80"],
+  "requirements": [
+        "copper/150",
+        "lead/120",
+        "titanium/120",
+        "silicon/100",
+        "plastanium/80",
+        "tungsten/60",
+        "surge-alloy/40"
+    ],
   "category": "production",
   "buildVisibility": "shown",
   "shownPlanets": ["serpulo"]

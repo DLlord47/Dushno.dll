@@ -24,7 +24,7 @@ public class DushnoPower{
 
     public static void load(){
         steamTurbine = new ConsumeGenerator("steam-turbine"){{
-            requirements(Category.power, BuildVisibility.shown, ItemStack.with(Items.copper, 80, Items.lead, 95, Items.graphite, 30, Items.silicon, 25, Items.metaglass, 40));
+            requirements(Category.power, BuildVisibility.shown, ItemStack.with(Items.copper, 80, Items.lead, 60, Items.graphite, 40, Items.metaglass, 30));
             shownPlanets.add(Planets.serpulo);
             consume(new ConsumeItemFlammable(0.75f));
             consumeLiquid(Liquids.water, 15f / 60f);
@@ -58,7 +58,7 @@ public class DushnoPower{
         // Plasma reactor: extremely efficient (400 power + 6 plasma/s for two turbines), extremely dangerous:
         // needs coolant, and if its small plasma buffer cannot be drained it explodes catastrophically.
         plasmaReactor = new PlasmaReactor("plasma-reactor"){{
-            requirements(Category.power, BuildVisibility.shown, ItemStack.with(Items.surgeAlloy, 500, Items.graphite, 1000, Items.silicon, 550, Items.lead, 900, DushnoItems.uranium235, 540, Items.phaseFabric, 230));
+            requirements(Category.power, BuildVisibility.shown, ItemStack.with(Items.copper, 300, Items.lead, 250, Items.titanium, 200, Items.plastanium, 150, Items.surgeAlloy, 150, Items.phaseFabric, 100, Items.tungsten, 80));
             shownPlanets.add(Planets.serpulo);
             size = 5;
             health = 1500;
@@ -85,7 +85,7 @@ public class DushnoPower{
 
         // Electrolysis of water: water -> deuterium (+ small oxygen loss), pink gas.
         deuteriumExtractor = new GenericCrafter("deuterium-extractor"){{
-            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with(Items.lead, 120, Items.graphite, 90, Items.silicon, 120, Items.titanium, 70, Items.metaglass, 50));
+            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with(Items.copper, 120, Items.lead, 100, Items.titanium, 60, Items.silicon, 50, Items.metaglass, 40));
             shownPlanets.add(Planets.serpulo);
             size = 3;
             health = 260;
@@ -110,7 +110,7 @@ public class DushnoPower{
 
         // Neutron irradiation of lithium: lithium + uranium-235 -> tritium, green gas.
         tritiumBreeder = new GenericCrafter("tritium-breeder"){{
-            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with(Items.copper, 200, Items.lead, 150, Items.silicon, 160, Items.titanium, 110, Items.thorium, 90, Items.metaglass, 60));
+            requirements(Category.crafting, BuildVisibility.shown, ItemStack.with(Items.copper, 200, Items.lead, 150, Items.titanium, 150, Items.plastanium, 100, DushnoItems.lithium, 80, DushnoItems.uranium235, 40));
             shownPlanets.add(Planets.serpulo);
             size = 3;
             health = 280;
@@ -128,7 +128,7 @@ public class DushnoPower{
         // Coolant (water / oxygen / cryofluid / helium) is handled by FusionReactor's thermal model:
         // without enough coolant the reactor melts down (weak explosion, strong radioactive wreck).
         fusionReactor = new FusionReactor("fusion-reactor"){{
-            requirements(Category.power, BuildVisibility.shown, ItemStack.with(Items.surgeAlloy, 600, DushnoItems.superconductor, 120, DushnoItems.advancedConductor, 150, Items.plastanium, 450, Items.phaseFabric, 300, Items.silicon, 650, Items.titanium, 550, Items.lead, 800));
+            requirements(Category.power, BuildVisibility.shown, ItemStack.with(Items.copper, 400, Items.lead, 300, Items.titanium, 250, Items.plastanium, 200, Items.phaseFabric, 150, DushnoItems.superconductor, 100, DushnoItems.uranium235, 80));
             shownPlanets.add(Planets.serpulo);
             size = 8;
             health = 3600;

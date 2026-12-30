@@ -19,14 +19,14 @@
                                              ]
                                }
                  },
-    "requirements":  [
-                         "silicon/450",
-                         "titanium/400",
-                         "lead/300",
-                         "plastanium/700",
-                         "thorium/300",
-                         "phase-fabric/800"
-                     ],
+    "requirements": [
+        "copper/180",
+        "lead/150",
+        "titanium/120",
+        "silicon/150",
+        "plastanium/100",
+        "dushno-uranium-238/80"
+    ],
     "category":  "crafting",
     "outputItem":  "phase-fabric/4",
     "name":  "Phase Loom",

@@ -7,7 +7,10 @@
   "unitType": "dushno-piece",
   "isFirstTier": true,
   "alwaysUnlocked": true,
-  "requirements": [],
+  "requirements": [
+        "copper/100",
+        "lead/80"
+    ],
   "buildVisibility": "shown",
   "shownPlanets": ["serpulo"],
   "category": "effect"

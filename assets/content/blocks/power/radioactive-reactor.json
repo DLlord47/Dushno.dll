@@ -5,12 +5,14 @@
     "size":  4,
     "category":  "power",
     "squareSprite":  true,
-    "requirements":  [
-                         "dushno-uranium-235/40",
-                         "silicon/100",
-                         "metaglass/80",
-                         "graphite/200"
-                     ],
+    "requirements": [
+        "copper/200",
+        "lead/150",
+        "titanium/150",
+        "silicon/100",
+        "plastanium/100",
+        "dushno-uranium-238/80"
+    ],
     "buildVisibility":  "shown",
     "shownPlanets":  [
                          "serpulo"

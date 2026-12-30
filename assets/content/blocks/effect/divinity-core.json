@@ -5,7 +5,16 @@
   "itemCapacity": 16500,
   "unitCapModifier": 60,
   "unitType": "dushno-omega",
-  "requirements": [],
+  "requirements": [
+        "copper/1000",
+        "lead/800",
+        "titanium/600",
+        "plastanium/500",
+        "phase-fabric/400",
+        "tungsten/300",
+        "dushno-superconductor/200",
+        "dushno-plutonium/100"
+    ],
   "buildVisibility": "shown",
   "shownPlanets": ["serpulo"],
   "category": "effect"

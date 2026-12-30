@@ -47,13 +47,14 @@
                         "amount":  5
                     }
                 ],
-    "requirements":  [
-                         "titanium/250",
-                         "thorium/120",
-                         "silicon/180",
-                         "plastanium/150",
-                         "phase-fabric/90"
-                     ],
+    "requirements": [
+        "copper/150",
+        "lead/120",
+        "titanium/150",
+        "silicon/120",
+        "plastanium/80",
+        "graphite/100"
+    ],
     "category":  "crafting",
     "buildVisibility":  "shown",
     "shownPlanets":  [

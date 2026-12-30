@@ -5,16 +5,11 @@
     "health":  10,
     "speed":  0.24,
     "displayedSpeed":  33,
-    "requirements":  [
-                         {
-                             "item":  "lead",
-                             "amount":  2
-                         },
-                         {
-                             "item":  "metaglass",
-                             "amount":  1
-                         }
-                     ],
+    "requirements": [
+        "lead/4",
+        "dushno-reinforced-glass/4",
+        "dushno-conductive-panel/2"
+    ],
     "category":  "distribution",
     "buildVisibility":  "shown",
     "shownPlanets":  [

@@ -2,7 +2,12 @@
   "type": "PayloadConveyor",
   "name": "Large Payload Conveyor",
   "health": 850, "size": 5, "category": "units",
-  "requirements": ["copper/70", "graphite/70", "dushno-uranium-235/30", "plastanium/40"],
+  "requirements": [
+        "copper/100",
+        "lead/80",
+        "titanium/60",
+        "graphite/50"
+    ],
   "canOverdrive": false, "payloadLimit": 5.5,
   "buildVisibility": "shown", "shownPlanets": ["serpulo"]
 }

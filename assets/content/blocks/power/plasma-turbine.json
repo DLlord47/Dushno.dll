@@ -5,14 +5,14 @@
     "health":  700,
     "category":  "power",
     "squareSprite":  false,
-    "requirements":  [
-                         "surge-alloy/250",
-                         "graphite/200",
-                         "copper/600",
-                         "silicon/400",
-                         "dushno-uranium-235/50",
-                         "phase-fabric/120"
-                     ],
+    "requirements": [
+        "copper/200",
+        "lead/150",
+        "titanium/120",
+        "silicon/100",
+        "surge-alloy/80",
+        "tungsten/50"
+    ],
     "buildVisibility":  "shown",
     "shownPlanets":  [
                          "serpulo"

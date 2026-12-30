@@ -26,6 +26,20 @@ public class DushnoOverrides{
         }
         replaceRequirement(Blocks.disassembler, Items.thorium, DushnoItems.uranium238);
 
+        // Vanilla Separator (slag processing, available after titanium): small chance of gold.
+        if(Blocks.separator instanceof Separator){
+            ((Separator)Blocks.separator).results = ItemStack.with(
+                Items.copper, 5,
+                Items.lead, 3,
+                Items.graphite, 2,
+                Items.titanium, 2,
+                DushnoItems.gold, 1
+            );
+        }
+
+        // Vanilla Surge Smelter: thorium is an endgame resource, so replace thorium in its build cost with titanium.
+        replaceRequirement(Blocks.surgeSmelter, Items.thorium, Items.titanium);
+
         // Vanilla Phase Weaver: consumes uranium-235 instead of thorium; build cost thorium -> uranium-238.
         for(Consume cons : Blocks.phaseWeaver.consumers){
             if(cons instanceof ConsumeItems){

@@ -8,6 +8,11 @@
   "shake": 3, "bulletSpeed": 9, "shootSound": "shootSalvo",
   "consumes": {"power": 1},
   "range": 320,
-  "requirements": ["lead/60", "silicon/55", "surge-alloy/20"],
+  "requirements": [
+        "copper/100",
+        "lead/80",
+        "silicon/60",
+        "metaglass/40"
+    ],
   "buildVisibility": "shown", "shownPlanets": ["serpulo"]
 }

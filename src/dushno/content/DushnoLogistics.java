@@ -29,14 +29,14 @@ public class DushnoLogistics{
         }};
 
         uraniumConveyor = new StackConveyor("uranium-conveyor"){{
-            requirements(Category.distribution, BuildVisibility.shown, ItemStack.with(Items.silicon, 2, Items.plastanium, 1, DushnoItems.uranium238, 1));
+            requirements(Category.distribution, BuildVisibility.shown, ItemStack.with(Items.silicon, 3, Items.plastanium, 2, DushnoItems.uranium238, 1));
             shownPlanets.add(Planets.serpulo);
             speed = 5f / 60f;
             itemCapacity = 20;
             health = 105;
         }};
         surgeAlloyRail = new StackConveyor("surge-alloy-rail"){{
-            requirements(Category.distribution, BuildVisibility.shown, ItemStack.with(Items.silicon, 2, Items.plastanium, 2, Items.titanium, 1, Items.surgeAlloy, 1));
+            requirements(Category.distribution, BuildVisibility.shown, ItemStack.with(Items.silicon, 4, Items.plastanium, 4, Items.titanium, 2, Items.surgeAlloy, 2));
             shownPlanets.add(Planets.serpulo);
             speed = 5f / 60f;
             itemCapacity = 40;
@@ -66,7 +66,7 @@ public class DushnoLogistics{
             transportDelay = 5;
             itemCapacity = 40;
             health = 105;
-            requirements(Category.distribution, BuildVisibility.shown, ItemStack.with(Items.silicon, 12, Items.plastanium, 6, DushnoItems.uranium235, 6));
+            requirements(Category.distribution, BuildVisibility.shown, ItemStack.with(Items.silicon, 12, Items.plastanium, 6, DushnoItems.uranium238, 8));
             shownPlanets.add(Planets.serpulo);
         }};
         surgeRailBridge = new StackBridge("surge-rail-bridge"){{
@@ -88,7 +88,7 @@ public class DushnoLogistics{
             arrowSpacing = 6f;
         }};
         thoriumBridge = new CustomItemBridge("thorium-bridge"){{
-            requirements(Category.distribution, BuildVisibility.shown, ItemStack.with(Items.copper, 8, Items.thorium, 6));
+            requirements(Category.distribution, BuildVisibility.shown, ItemStack.with(Items.silicon, 10, Items.lead, 10, DushnoItems.uranium238, 8));
             shownPlanets.add(Planets.serpulo);
             fadeIn = moveArrows = true;
             range = 7;
@@ -120,7 +120,7 @@ public class DushnoLogistics{
             health = 105;
         }};
         uraniumBridgeConduit = new LiquidBridge("uranium-bridge-conduit"){{
-            requirements(Category.liquid, BuildVisibility.shown, ItemStack.with(Items.metaglass, 8, Items.graphite, 6, DushnoItems.uranium235, 2));
+            requirements(Category.liquid, BuildVisibility.shown, ItemStack.with(Items.metaglass, 8, Items.graphite, 6, DushnoItems.uranium238, 4));
             shownPlanets.add(Planets.serpulo);
             fadeIn = moveArrows = hasPower = false;
             health = 105;
