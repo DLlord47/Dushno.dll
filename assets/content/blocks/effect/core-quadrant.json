@@ -1,0 +1,14 @@
+{
+  "type": "CoreBlock",
+  "size": 6,
+  "health": 12500,
+  "armor": 5,
+  "itemCapacity": 24000,
+  "unitCapModifier": 48,
+  "unitType": "dushno-lambda",
+  "thrusterLength": 10,
+  "requirements": [],
+  "buildVisibility": "shown",
+  "shownPlanets": ["serpulo"],
+  "category": "effect"
+}

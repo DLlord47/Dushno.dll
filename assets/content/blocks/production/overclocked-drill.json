@@ -1,0 +1,23 @@
+{
+  "type": "Drill",
+  "name": "Overclocked Drill",
+  "description": "Faster than the Airblast Drill, but requires constant cooling. Cannot be boosted by liquids.",
+  "size": 4,
+  "tier": 6,
+  "drawRim": true,
+  "drillTime": 30,
+  "updateEffect": "pulverizeRed",
+  "updateEffectChance": 0.03,
+  "drillEffect": "mineHuge",
+  "rotateSpeed": 12,
+  "itemCapacity": 20,
+  "hardnessDrillMultiplier": 4.5,
+  "liquidBoostIntensity": 1,
+  "liquidCapacity": 10,
+  "envDisabled": 16,
+  "consumes": {"power": 6, "liquid": {"liquid": "cryofluid", "amount": 0.1}},
+  "requirements": ["graphite/350", "silicon/600", "thorium/150", "phase-fabric/80"],
+  "category": "production",
+  "buildVisibility": "shown",
+  "shownPlanets": ["serpulo"]
+}

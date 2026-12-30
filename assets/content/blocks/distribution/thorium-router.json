@@ -1,0 +1,21 @@
+{
+    "type":  "Router",
+    "name":  "Thorium Router",
+    "description":  "Stronger and faster than the standard Router.\nWarning! Item throughput limited by FPS.",
+    "health":  200,
+    "requirements":  [
+                         {
+                             "item":  "copper",
+                             "amount":  3
+                         },
+                         {
+                             "item":  "thorium",
+                             "amount":  3
+                         }
+                     ],
+    "category":  "distribution",
+    "buildVisibility":  "shown",
+    "shownPlanets":  [
+                         "serpulo"
+                     ]
+}

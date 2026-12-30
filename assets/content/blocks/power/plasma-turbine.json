@@ -1,0 +1,92 @@
+{
+    "name":  "Plasma Turbine",
+    "type":  "ConsumeGenerator",
+    "size":  3,
+    "health":  700,
+    "category":  "power",
+    "squareSprite":  false,
+    "requirements":  [
+                         "surge-alloy/250",
+                         "graphite/200",
+                         "copper/600",
+                         "silicon/400",
+                         "dushno-uranium-235/50",
+                         "phase-fabric/120"
+                     ],
+    "buildVisibility":  "shown",
+    "shownPlanets":  [
+                         "serpulo"
+                     ],
+    "hasLiquids":  true,
+    "consumes":  {
+                     "liquids":  [
+                                     {
+                                         "liquid":  "dushno-plasma",
+                                         "amount":  0.05
+                                     }
+                                 ]
+                 },
+    "powerProduction":  160,
+    "ambientSound":  "loopFlux",
+    "ambientSoundVolume":  0.10,
+    "drawer":  {
+                   "type":  "DrawMulti",
+                   "drawers":  [
+                                   {
+                                       "type":  "DrawRegion",
+                                       "suffix":  "-bottom"
+                                   },
+                                   {
+                                       "type":  "DrawLiquidTile",
+                                       "drawLiquid":  "dushno-plasma",
+                                       "padding":  3
+                                   },
+                                   {
+                                       "type":  "DrawRegion",
+                                       "suffix":  "-bottom2"
+                                   },
+                                   {
+                                       "type":  "dushno.world.draw.DrawAnimatedFrames",
+                                       "prefix":  "-rotor",
+                                       "frames":  1,
+                                       "frameDuration":  1,
+                                       "color":  "FFFFFFFF",
+                                       "alpha":  1.0,
+                                       "additive":  false,
+                                       "spin":  true,
+                                       "rotateSpeed":  1.5,
+                                       "alwaysActive":  true,
+                                       "efficiencySpin":  true
+                                   },
+                                   {
+                                       "type":  "dushno.world.draw.DrawAnimatedFrames",
+                                       "prefix":  "-rotor2",
+                                       "frames":  1,
+                                       "frameDuration":  1,
+                                       "color":  "FFFFFFFF",
+                                       "alpha":  1.0,
+                                       "additive":  false,
+                                       "spin":  true,
+                                       "rotateSpeed":  -1.5,
+                                       "alwaysActive":  true,
+                                       "efficiencySpin":  true
+                                   },
+                                   {
+                                       "type":  "DrawRegion",
+                                       "suffix":  "-top"
+                                   },
+                                   {
+                                       "type":  "DrawDefault"
+                                   },
+                                   {
+                                       "type":  "dushno.world.draw.DrawAnimatedFrames",
+                                       "prefix":  "-glow",
+                                       "frames":  1,
+                                       "frameDuration":  1,
+                                       "color":  "D6F7FF",
+                                       "alpha":  0.9,
+                                       "additive":  true
+                                   }
+                               ]
+               }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Charging",
+  "description": "Focused on charging a laser shot: cannot move or turn weapons.",
+  "color": "00000000",
+  "speedMultiplier": 0,
+  "disarm": true,
+  "show": false,
+  "effect": "none",
+  "applyEffect": "none",
+  "generateIcons": false
+}

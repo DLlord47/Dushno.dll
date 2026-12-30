@@ -1,0 +1,10 @@
+{
+    "displayName": "Dushno.dll",
+    "name": "dushno",
+    "author": ".dll",
+    "main": "dushno.Dushno",
+    "description": "",
+    "version": "1.0",
+    "minGameVersion": 160,
+    "java": true
+}

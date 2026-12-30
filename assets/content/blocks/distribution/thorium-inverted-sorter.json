@@ -1,0 +1,27 @@
+{
+    "type":  "Sorter",
+    "name":  "Thorium Inverted Sorter",
+    "description":  "Stronger than the standard Inverted Sorter.",
+    "health":  200,
+    "buildCostMultiplier":  3,
+    "invert":  true,
+    "requirements":  [
+                         {
+                             "item":  "copper",
+                             "amount":  2
+                         },
+                         {
+                             "item":  "lead",
+                             "amount":  2
+                         },
+                         {
+                             "item":  "thorium",
+                             "amount":  2
+                         }
+                     ],
+    "category":  "distribution",
+    "buildVisibility":  "shown",
+    "shownPlanets":  [
+                         "serpulo"
+                     ]
+}

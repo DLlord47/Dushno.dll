@@ -1,0 +1,84 @@
+{
+    "type":  "Separator",
+    "name":  "Slag Separator",
+    "description":  "Separates slag into trace amounts of exotic mineral components at low efficiency. Can produce plastanium and phase fabric.",
+    "size":  4,
+    "hasPower":  true,
+    "hasItems":  true,
+    "hasLiquids":  true,
+    "itemCapacity":  40,
+    "liquidCapacity":  120,
+    "consumes":  {
+                     "power":  6,
+                     "items":  [
+                                   "scrap/2"
+                               ],
+                     "liquids":  [
+                                     {
+                                         "liquid":  "slag",
+                                         "amount":  0.2
+                                     }
+                                 ]
+                 },
+    "craftTime":  30,
+    "results":  [
+                    {
+                        "item":  "titanium",
+                        "amount":  35
+                    },
+                    {
+                        "item":  "thorium",
+                        "amount":  3
+                    },
+                    {
+                        "item":  "dushno-uranium-238",
+                        "amount":  15
+                    },
+                    {
+                        "item":  "plastanium",
+                        "amount":  25
+                    },
+                    {
+                        "item":  "phase-fabric",
+                        "amount":  10
+                    },
+                    {
+                        "item":  "dushno-gold",
+                        "amount":  5
+                    }
+                ],
+    "requirements":  [
+                         "titanium/250",
+                         "thorium/120",
+                         "silicon/180",
+                         "plastanium/150",
+                         "phase-fabric/90"
+                     ],
+    "category":  "crafting",
+    "buildVisibility":  "shown",
+    "shownPlanets":  [
+                         "serpulo"
+                     ],
+    "drawer":  {
+                   "type":  "DrawMulti",
+                   "drawers":  [
+                                   {
+                                       "type":  "DrawDefault"
+                                   },
+                                   {
+                                       "type":  "dushno.world.draw.DrawAnimatedFrames",
+                                       "prefix":  "-spinner",
+                                       "frames":  1,
+                                       "frameDuration":  1,
+                                       "color":  "FFFFFFFF",
+                                       "alpha":  0.95,
+                                       "minWarmup":  0.02,
+                                       "additive":  false,
+                                       "spin":  true,
+                                       "rotateSpeed":  0.5,
+                                       "alwaysActive":  true,
+                                       "efficiencySpin":  true
+                                   }
+                               ]
+               }
+}

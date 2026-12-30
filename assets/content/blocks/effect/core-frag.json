@@ -1,0 +1,14 @@
+{
+  "type": "CoreBlock",
+  "size": 2,
+  "health": 500,
+  "itemCapacity": 1000,
+  "unitCapModifier": 4,
+  "unitType": "dushno-piece",
+  "isFirstTier": true,
+  "alwaysUnlocked": true,
+  "requirements": [],
+  "buildVisibility": "shown",
+  "shownPlanets": ["serpulo"],
+  "category": "effect"
+}

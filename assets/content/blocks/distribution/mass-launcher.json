@@ -1,0 +1,13 @@
+{
+  "name": "Mass Launcher",
+  "type": "MassDriver",
+  "category": "distribution",
+  "size": 2, "itemCapacity": 90, "reload": 120, "rotateSpeed": 5, "minDistribute": 30,
+  "smokeEffect": "shootBigSmoke",
+  "shootEffect": {"type": "MultiEffect", "effects": ["shootBig", {"type": "ExplosionEffect", "sparkColor": "ffd37f", "waveColor": "ffd37f", "waveStroke": 3, "waveRad": 18}]},
+  "shake": 3, "bulletSpeed": 9, "shootSound": "shootSalvo",
+  "consumes": {"power": 1},
+  "range": 320,
+  "requirements": ["lead/60", "silicon/55", "surge-alloy/20"],
+  "buildVisibility": "shown", "shownPlanets": ["serpulo"]
+}

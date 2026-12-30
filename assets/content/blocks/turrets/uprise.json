@@ -1,0 +1,67 @@
+{
+    "type":  "LaserTurret",
+    "name":  "Uprise",
+    "size":  8,
+    "unitSort":  "strongest",
+    "health":  8660,
+    "reload":  170,
+    "range":  345,
+    "heatColor":  "FFFFFFFF",
+    "targetAir":  true,
+    "targetGround":  true,
+    "shootCone":  40,
+    "consumes":  {
+                     "power":  48,
+                     "coolant":  {
+                                     "amount":  1.5
+                                 }
+                 },
+    "update":  true,
+    "hasPower":  true,
+    "shootEffect":  "shootBigSmoke2",
+    "firingMoveFract":  0.5,
+    "shootDuration":  430,
+    "shootSound":  "shootMeltdown",
+    "loopSound":  "beamMeltdown",
+    "loopSoundVolume":  4.5,
+    "rotateSpeed":  2,
+    "shootType":  {
+                      "type":  "ContinuousLaserBulletType",
+                      "damage":  500,
+                      "width":  13,
+                      "oscScl":  2,
+                      "oscMag":  5,
+                      "length":  350,
+                      "status":  "melting",
+                      "largeHit":  true,
+                      "statusDuration":  1800,
+                      "hitEffect":  {
+                                        "type":  "ParticleEffect",
+                                        "particles":  6,
+                                        "length":  50,
+                                        "lifetime":  15,
+                                        "line":  true,
+                                        "lenFrom":  12,
+                                        "lenTo":  12,
+                                        "strokeFrom":  3,
+                                        "strokeTo":  0.5,
+                                        "colorFrom":  "ffb98b",
+                                        "colorTo":  "ffb98b50"
+                                    },
+                      "drawSize":  500,
+                      "incendChance":  10,
+                      "pierce":  true,
+                      "incendSpread":  7,
+                      "incendAmount":  4,
+                      "fragBullets":  1
+                  },
+    "category":  "turret",
+    "recoil":  10.5,
+    "buildVisibility":  "shown",
+    "shownPlanets":  [
+                         "serpulo"
+                     ],
+    "requirements":  [
+
+                     ]
+}

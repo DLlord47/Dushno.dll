@@ -1,0 +1,23 @@
+{
+    "type":  "flying",
+    "playerControllable":  false,
+    "controllable":  false,
+    "controller":  "BuilderAI",
+    "defaultCommand":  "rebuild",
+    "lowAltitude":  true,
+    "speed":  5,
+    "accel":  0.02,
+    "drag":  0.04,
+    "hidden":  true,
+    "flying":  true,
+    "buildSpeed":  1,
+    "buildPower":  10,
+    "health":  30,
+    "hitSize":  5,
+    "armor":  5,
+    "engineOffset":  6,
+    "targetAir":  true,
+    "faceTarget":  true,
+    "isEnemy":  false,
+    "weapons": [{"name": "", "display": false, "noAttack": true, "bullet": {"type": "BulletType", "instantDisappear": true, "collides": false}}]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "CoreBlock",
+  "size": 7,
+  "health": 9870,
+  "itemCapacity": 16500,
+  "unitCapModifier": 60,
+  "unitType": "dushno-omega",
+  "requirements": [],
+  "buildVisibility": "shown",
+  "shownPlanets": ["serpulo"],
+  "category": "effect"
+}

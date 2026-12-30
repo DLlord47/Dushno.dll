@@ -1,0 +1,9 @@
+{
+    "color":  "90dbff",
+    "dragMultiplier":  0,
+    "show":  true,
+    "effect":  "none",
+    "applyEffect":  "none",
+    "healthMultiplier":  0.9,
+    "generateIcons":  false
+}

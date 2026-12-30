@@ -1,0 +1,81 @@
+{
+    "name":  "Nuclear Reactor",
+    "description":  "Generates energy from radioactive fuel and graphite. Heat depends on the fuel type and amount; water, oxygen, cryofluid and helium cool it at different rates. Without enough coolant it overheats and explodes, leaving a lethal radioactive meltdown.",
+    "type":  "dushno.world.blocks.power.ThermalReactor",
+    "size":  4,
+    "category":  "power",
+    "squareSprite":  true,
+    "requirements":  [
+                         "dushno-uranium-235/40",
+                         "silicon/100",
+                         "metaglass/80",
+                         "graphite/200"
+                     ],
+    "buildVisibility":  "shown",
+    "shownPlanets":  [
+                         "serpulo"
+                     ],
+    "powerProduction":  46,
+    "itemDuration":  360,
+    "itemCapacity":  40,
+    "liquidCapacity":  40,
+    "explodeSound":  "explosionReactor2",
+    "explosionMinWarmup":  0.8,
+    "explosionDamage":  9000,
+    "explosionRadius":  20,
+    "explosionShake":  8,
+    "explosionShakeDuration":  20,
+    "explodeEffect":  [
+                          "massiveExplosion",
+                          "impactReactorExplosion"
+                      ],
+    "ambientSound":  "loopFlux",
+    "ambientSoundVolume":  0.4,
+    "steam":  "dushno-steam",
+    "steamOutput":  0.03,
+    "coolantOutput":  "dushno-radioactive-water",
+    "coolantOutputRate":  0.00833,
+    "drawer":  {
+                   "type":  "DrawMulti",
+                   "drawers":  [
+                                   {
+                                       "type":  "DrawRegion",
+                                       "suffix":  "-bottom"
+                                   },
+                                   {
+                                       "type":  "DrawLiquidTile",
+                                       "drawLiquid":  "water",
+                                       "alpha":  0.7,
+                                       "padding":  2.05
+                                   },
+                                   {
+                                       "type":  "DrawLiquidTile",
+                                       "drawLiquid":  "dushno-oxygen",
+                                       "alpha":  0.7,
+                                       "padding":  2.05
+                                   },
+                                   {
+                                       "type":  "DrawLiquidTile",
+                                       "drawLiquid":  "cryofluid",
+                                       "alpha":  0.7,
+                                       "padding":  2.05
+                                   },
+                                   {
+                                       "type":  "DrawLiquidTile",
+                                       "drawLiquid":  "dushno-helium",
+                                       "alpha":  0.7,
+                                       "padding":  2.05
+                                   },
+                                   {
+                                       "type":  "DrawDefault"
+                                   },
+                                   {
+                                       "type":  "DrawFlame",
+                                       "flameRadius":  3.5,
+                                       "flameRadiusIn":  1.5,
+                                       "flameRadiusScl":  7,
+                                       "flameColor":  "BFFBFF"
+                                   }
+                               ]
+               }
+}

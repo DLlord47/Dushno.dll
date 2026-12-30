@@ -1,0 +1,8 @@
+{
+  "type": "PayloadRouter",
+  "name": "Large Payload Router",
+  "health": 1000, "size": 5, "category": "units",
+  "requirements": ["copper/70", "graphite/100", "dushno-uranium-235/30", "plastanium/60"],
+  "canOverdrive": false, "payloadLimit": 5.5,
+  "buildVisibility": "shown", "shownPlanets": ["serpulo"]
+}

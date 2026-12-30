@@ -1,0 +1,60 @@
+{
+    "type":  "Reconstructor",
+    "size":  11,
+    "constructTime":  12000,
+    "liquidCapacity":  380,
+    "consumes":  {
+                     "power":  38,
+                     "items":  {
+                                   "items":  [
+                                                 "silicon/1400",
+                                                 "surge-alloy/1500",
+                                                 "phase-fabric/860",
+                                                 "metaglass/1000",
+                                                 "plastanium/1100",
+                                                 "titanium/980"
+                                             ]
+                               },
+                     "liquids":  [
+                                     "dushno-oxygen/2"
+                                 ]
+                 },
+    "upgrades":  [
+                     [
+                         "reign",
+                         "dushno-anvil"
+                     ],
+                     [
+                         "eclipse",
+                         "dushno-twilight"
+                     ],
+                     [
+                         "navanax",
+                         "dushno-mariana"
+                     ],
+                     [
+                         "toxopid",
+                         "dushno-scylla"
+                     ],
+                     [
+                         "oct",
+                         "dushno-atlas"
+                     ],
+                     [
+                         "corvus",
+                         "dushno-impaler"
+                     ],
+                     [
+                         "omura",
+                         "dushno-leviathan"
+                     ]
+                 ],
+    "category":  "units",
+    "requirements":  [
+
+                     ],
+    "buildVisibility":  "shown",
+    "shownPlanets":  [
+                         "serpulo"
+                     ]
+}

@@ -1,0 +1,24 @@
+{
+    "name":  "Mini Accelerator",
+    "description":  "A tiny mass driver that can pew pew.",
+    "type":  "MassDriver",
+    "category":  "distribution",
+    "size":  1,
+    "itemCapacity":  55,
+    "reload":  40,
+    "range":  120,
+    "shake":  0.2,
+    "shootSound":  "pew-pew",
+    "consumes":  {
+                     "power":  0.55
+                 },
+    "requirements":  [
+                         "dushno-aluminium/12",
+                         "plastanium/12",
+                         "dushno-aluminium-alloy/25"
+                     ],
+    "buildVisibility":  "shown",
+    "shownPlanets":  [
+                         "serpulo"
+                     ]
+}

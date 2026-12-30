@@ -1,0 +1,27 @@
+{
+    "type":  "OverflowGate",
+    "name":  "Thorium Overflow Gate",
+    "description":  "Stronger than the standard Overflow Gate.",
+    "health":  200,
+    "inverted":  false,
+    "buildCostMultiplier":  3,
+    "requirements":  [
+                         {
+                             "item":  "copper",
+                             "amount":  4
+                         },
+                         {
+                             "item":  "lead",
+                             "amount":  2
+                         },
+                         {
+                             "item":  "thorium",
+                             "amount":  3
+                         }
+                     ],
+    "category":  "distribution",
+    "buildVisibility":  "shown",
+    "shownPlanets":  [
+                         "serpulo"
+                     ]
+}

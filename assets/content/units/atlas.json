@@ -1,0 +1,97 @@
+{
+    "type":  "payload",
+    "controller":  "DefenderAI",
+    "singleTarget":  true,
+    "faceTarget":  false,
+    "buildSpeed":  15,
+    "drawShields":  false,
+    "payloadCapacity":  5000,
+    "crashDamageMultiplier":  20,
+    "speed":  0.75,
+    "accel":  0.2,
+    "drag":  0.2,
+    "rotateSpeed":  1.4,
+    "flying":  true,
+    "health":  48000,
+    "hitSize":  75,
+    "armor":  35,
+    "engineOffset":  52,
+    "range":  180,
+    "engineSize":  6,
+    "commandLimit":  3,
+    "abilities":  [
+                      {
+                          "type":  "UnitSpawnAbility",
+                          "spawnX":  30,
+                          "spawnY":  -10,
+                          "unit":  "dushno-nano-builder",
+                          "spawnTime":  800
+                      },
+                      {
+                          "type":  "UnitSpawnAbility",
+                          "spawnX":  -30,
+                          "spawnY":  -10,
+                          "unit":  "dushno-nano-repairer",
+                          "spawnTime":  800
+                      },
+                      {
+                          "type":  "UnitSpawnAbility",
+                          "spawnX":  -17,
+                          "spawnY":  -23,
+                          "unit":  "dushno-nano-healer",
+                          "spawnTime":  800
+                      },
+                      {
+                          "type":  "UnitSpawnAbility",
+                          "spawnX":  17,
+                          "spawnY":  -23,
+                          "unit":  "dushno-nano-driller",
+                          "spawnTime":  800
+                      },
+                      {
+                          "type":  "EnergyFieldAbility",
+                          "statusDuration":  300,
+                          "status":  "electrified",
+                          "maxTargets":  10,
+                          "damage":  100,
+                          "healPercent":  0.6,
+                          "range":  287.5,
+                          "sectors":  4,
+                          "rotateSpeed":  3,
+                          "hitBuildings":  true,
+                          "sectorRad":  0.64,
+                          "effectRadius":  10,
+                          "reload":  100
+                      },
+                      {
+                          "type":  "mindustry.entities.abilities.RepairFieldAbility",
+                          "healEffect":  {
+                                             "type":  "WaveEffect",
+                                             "line":  true,
+                                             "particles":  1,
+                                             "lifetime":  40,
+                                             "sizeFrom":  12,
+                                             "sizeTo":  0,
+                                             "colorFrom":  "84F491FF",
+                                             "colorTo":  "84F491FF"
+                                         },
+                          "range":  300,
+                          "amount":  200,
+                          "reload":  300
+                      },
+                      {
+                          "type":  "ShieldArcAbility",
+                          "radius":  300,
+                          "angle":  360,
+                          "drawArc":  true,
+                          "whenShooting":  false,
+                          "regen":  15,
+                          "width":  25,
+                          "max":  12000,
+                          "cooldown":  500
+                      }
+                  ],
+    "shownPlanets":  [
+                         "serpulo"
+                     ]
+}

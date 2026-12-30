@@ -1,0 +1,24 @@
+{
+    "type":  "Junction",
+    "name":  "Surge Junction",
+    "description":  "Stronger and faster than the Thorium Junction.",
+    "health":  225,
+    "buildCostMultiplier":  6,
+    "speed":  11,
+    "capacity":  12,
+    "requirements":  [
+                         {
+                             "item":  "titanium",
+                             "amount":  2
+                         },
+                         {
+                             "item":  "surge-alloy",
+                             "amount":  2
+                         }
+                     ],
+    "category":  "distribution",
+    "buildVisibility":  "shown",
+    "shownPlanets":  [
+                         "serpulo"
+                     ]
+}
