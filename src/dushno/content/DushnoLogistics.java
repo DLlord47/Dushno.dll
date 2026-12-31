@@ -13,10 +13,10 @@ import dushno.world.blocks.distribution.StackBridge;
 /** Java logistics blocks ported from the old mod; starium / starium-alloy recipes became uranium ones. */
 public class DushnoLogistics{
     public static Unloader microUnloader, layeredUnloader;
-    public static StackConveyor uraniumConveyor, surgeAlloyRail, tungstenConveyor;
+    public static StackConveyor plateStackConveyor, panelStackConveyor, singularityStackConveyor;
     public static StackBridge plastaniumBridge, uraniumBridge, surgeRailBridge;
     public static BufferedItemBridge titaniumBridge;
-    public static CustomItemBridge thoriumBridge;
+    public static CustomItemBridge tungstenBridge;
     public static LiquidBridge titaniumBridgeConduit, uraniumBridgeConduit;
     public static Conduit uraniumConduit;
 
@@ -28,27 +28,29 @@ public class DushnoLogistics{
             speed = 15f;
         }};
 
-        uraniumConveyor = new StackConveyor("uranium-conveyor"){{
-            requirements(Category.distribution, BuildVisibility.shown, ItemStack.with(Items.silicon, 3, Items.plastanium, 2, DushnoItems.uranium238, 1));
+        // Stack conveyors: two conductive-composite tiers + one placeholder endgame tier
+        // (dedicated endgame material is not added yet; existing endgame materials are used as a placeholder).
+        plateStackConveyor = new StackConveyor("plate-stack-conveyor"){{
+            requirements(Category.distribution, BuildVisibility.shown, ItemStack.with(Items.silicon, 2, DushnoItems.conductivePlate, 2, DushnoItems.reinforcedGlass, 1));
             shownPlanets.add(Planets.serpulo);
             speed = 5f / 60f;
             itemCapacity = 20;
             health = 105;
         }};
-        surgeAlloyRail = new StackConveyor("surge-alloy-rail"){{
-            requirements(Category.distribution, BuildVisibility.shown, ItemStack.with(Items.silicon, 4, Items.plastanium, 4, Items.titanium, 2, Items.surgeAlloy, 2));
+        panelStackConveyor = new StackConveyor("panel-stack-conveyor"){{
+            requirements(Category.distribution, BuildVisibility.shown, ItemStack.with(Items.silicon, 4, DushnoItems.conductivePanel, 2, DushnoItems.carbonFiber, 2, DushnoItems.thermoshield, 1));
             shownPlanets.add(Planets.serpulo);
-            speed = 5f / 60f;
-            itemCapacity = 40;
+            speed = 6f / 60f;
+            itemCapacity = 30;
             health = 200;
         }};
-        tungstenConveyor = new StackConveyor("tungsten-conveyor"){{
-            requirements(Category.distribution, BuildVisibility.shown, ItemStack.with(Items.graphite, 4, Items.tungsten, 2));
+        singularityStackConveyor = new StackConveyor("singularity-stack-conveyor"){{
+            requirements(Category.distribution, BuildVisibility.shown, ItemStack.with(Items.silicon, 6, DushnoItems.superconductor, 3, Items.tungsten, 2, DushnoItems.radolite, 1));
             shownPlanets.add(Planets.serpulo);
             outputRouter = false;
-            health = 140;
+            health = 260;
             speed = 6f / 60f;
-            itemCapacity = 5;
+            itemCapacity = 50;
         }};
         plastaniumBridge = new StackBridge("plastanium-bridge"){{
             range = 5;
@@ -87,8 +89,8 @@ public class DushnoLogistics{
             bufferCapacity = 22;
             arrowSpacing = 6f;
         }};
-        thoriumBridge = new CustomItemBridge("thorium-bridge"){{
-            requirements(Category.distribution, BuildVisibility.shown, ItemStack.with(Items.silicon, 10, Items.lead, 10, DushnoItems.uranium238, 8));
+        tungstenBridge = new CustomItemBridge("tungsten-bridge"){{
+            requirements(Category.distribution, BuildVisibility.shown, ItemStack.with(Items.silicon, 8, Items.lead, 8, Items.tungsten, 4));
             shownPlanets.add(Planets.serpulo);
             fadeIn = moveArrows = true;
             range = 7;

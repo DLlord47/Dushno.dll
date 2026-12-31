@@ -11,26 +11,11 @@
                      "power":  0.45
                  },
     "requirements":  [
-                         {
-                             "item":  "lead",
-                             "amount":  10
-                         },
-                         {
-                             "item":  "graphite",
-                             "amount":  10
-                         },
-                         {
-                             "item":  "silicon",
-                             "amount":  7
-                         },
-                         {
-                             "item":  "phase-fabric",
-                             "amount":  5
-                         },
-                         {
-                             "item":  "thorium",
-                             "amount":  10
-                         }
+                         "lead/10",
+                         "graphite/10",
+                         "silicon/7",
+                         "phase-fabric/5",
+                         "tungsten/10"
                      ],
     "category":  "distribution",
     "buildVisibility":  "shown",

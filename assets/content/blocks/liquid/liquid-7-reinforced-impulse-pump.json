@@ -10,30 +10,12 @@
                      "power":  1.95
                  },
     "requirements":  [
-                         {
-                             "item":  "copper",
-                             "amount":  80
-                         },
-                         {
-                             "item":  "metaglass",
-                             "amount":  90
-                         },
-                         {
-                             "item":  "titanium",
-                             "amount":  40
-                         },
-                         {
-                             "item":  "thorium",
-                             "amount":  50
-                         },
-                         {
-                             "item":  "silicon",
-                             "amount":  30
-                         },
-                         {
-                             "item":  "surge-alloy",
-                             "amount":  15
-                         }
+                         "copper/80",
+                         "metaglass/90",
+                         "titanium/40",
+                         "tungsten/50",
+                         "silicon/30",
+                         "surge-alloy/15"
                      ],
     "category":  "liquid",
     "buildVisibility":  "shown",

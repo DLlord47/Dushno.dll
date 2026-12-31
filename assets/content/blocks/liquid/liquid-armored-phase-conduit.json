@@ -10,26 +10,11 @@
                      "power":  0.45
                  },
     "requirements":  [
-                         {
-                             "item":  "metaglass",
-                             "amount":  20
-                         },
-                         {
-                             "item":  "titanium",
-                             "amount":  10
-                         },
-                         {
-                             "item":  "silicon",
-                             "amount":  7
-                         },
-                         {
-                             "item":  "phase-fabric",
-                             "amount":  5
-                         },
-                         {
-                             "item":  "thorium",
-                             "amount":  15
-                         }
+                         "metaglass/20",
+                         "titanium/10",
+                         "silicon/7",
+                         "phase-fabric/5",
+                         "tungsten/15"
                      ],
     "category":  "liquid",
     "buildVisibility":  "shown",

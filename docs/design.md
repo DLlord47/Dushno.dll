@@ -435,6 +435,26 @@
 - `docs/balance.md` обновлён (Авгур перенесён на этап 5, турели/реконструкторы переоценены).
 - Сборка: `BUILD OK`, jar 3 028 176 байт; headless-тест: `1 mods loaded`, ошибок нет.
 
+## Правки 23: уран в реконструкторах, переработка ториевой логистики, конвейеры из композитов
+
+- **Ванильные реконструкторы T3–T5:** в `DushnoOverrides` торий в стоимости постройки заменён: `multiplicativeReconstructor` (T3) → `uranium-238 650`; `exponentialReconstructor` (T4) → `uranium-235 750`; `tetrativeReconstructor` (T5) → `uranium-235 1000`. В их `consumeItems` тория нет — ничего менять не пришлось.
+- **Бронированный конвейер:** `armored-thorium-conveyor` → `armored-uranium-conveyor` («Бронированный урановый конвейер»), в рецепте торий 5 → уран-238 5 (спрайты переименованы, временные).
+- **Ториевая логистика → вольфрамовая:**
+  - `thorium-conveyor` → `tungsten-conveyor` (обычный конвейер, скорость 22; старый StackConveyor `tungsten-conveyor` переименован, см. ниже);
+  - `thorium-router/junction/sorter/inverted-sorter/overflow-gate/underflow-gate/distributor/unloader` → `tungsten-*`; `thorium-bridge` (Java `CustomItemBridge`) → `tungsten-bridge`;
+  - `liquid-10-thorium-conduit` → `liquid-10-tungsten-conduit`, `liquid-15-armored-thorium-conduit` → `liquid-15-armored-tungsten-conduit`, `liquid-5-thorium-pump` → `liquid-5-tungsten-pump`; в остальных жидкостных блоках и `quant-conveyor` торий в требованиях заменён на вольфрам;
+  - все старые спрайты переименованы под новые id (временные текстуры), RU/EN локализация обновлена; старые ключи удалены.
+- **Стеклянный и кинетический конвейеры → композитные:**
+  - `glass-conveyor` (33) → `plate-conveyor` («Пластинчатый конвейер» / Plate Conveyor): Pb 2, RG 2, CP 2;
+  - `surge-alloy-conveyor` (44) → `panel-conveyor` («Панельный конвейер» / Panel Conveyor): CPanel 2, CF 2, TSh 1;
+  - `armored-surge-alloy-conveyor` → `armored-panel-conveyor`: CPanel 3, CF 2, TSh 2;
+  - спрайты переименованы (временные текстуры).
+- **Стаковые конвейеры (3 StackConveyor):**
+  - `uranium-conveyor` → `plate-stack-conveyor`: пачка 20, скорость 5/60, Si 2, CP 2, RG 1;
+  - `surge-alloy-rail` → `panel-stack-conveyor`: пачка 30, скорость 6/60, Si 4, CPanel 2, CF 2, TSh 1;
+  - `tungsten-conveyor` (старый StackConveyor) → `singularity-stack-conveyor`: пачка 50, скорость 6/60, заглушка Si 6, SC 3, W 2, RS 1. Отдельный эндгейм-материал не добавлялся (рабочее название для будущего — «Сингулярит» / Singularite); спрайты переименованы, старые `tungsten-conveyor*`-спрайты StackConveyor освободили имена для нового обычного вольфрамового конвейера.
+- `docs/balance.md` обновлён (раздел логистики). Сборка: `BUILD OK`, jar 3 028 322 байт; headless-тест: `1 mods loaded`, ошибок нет.
+
 ## Открытые вопросы
 
 Подробная инвентаризация источников — в `docs/sources.md` (§6 — ответы и что осталось).

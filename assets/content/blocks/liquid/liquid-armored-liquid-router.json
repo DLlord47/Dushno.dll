@@ -5,18 +5,9 @@
     "health":  200,
     "liquidCapacity":  40,
     "requirements":  [
-                         {
-                             "item":  "graphite",
-                             "amount":  4
-                         },
-                         {
-                             "item":  "metaglass",
-                             "amount":  2
-                         },
-                         {
-                             "item":  "thorium",
-                             "amount":  3
-                         }
+                         "graphite/4",
+                         "metaglass/2",
+                         "tungsten/3"
                      ],
     "category":  "liquid",
     "buildVisibility":  "shown",

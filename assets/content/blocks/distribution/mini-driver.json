@@ -12,12 +12,12 @@
     "consumes":  {
                      "power":  0.55
                  },
-    "requirements": [
-        "copper/80",
-        "lead/60",
-        "silicon/40",
-        "dushno-aluminium/30"
-    ],
+    "requirements":  [
+                         "copper/80",
+                         "lead/60",
+                         "silicon/40",
+                         "dushno-aluminium/30"
+                     ],
     "buildVisibility":  "shown",
     "shownPlanets":  [
                          "serpulo"

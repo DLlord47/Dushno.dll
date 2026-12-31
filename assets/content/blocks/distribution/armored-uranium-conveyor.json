@@ -1,0 +1,18 @@
+{
+    "type":  "ArmoredConveyor",
+    "health":  250,
+    "speed":  0.16,
+    "displayedSpeed":  22,
+    "requirements":  [
+                         "graphite/2",
+                         "titanium/3",
+                         "dushno-uranium-238/5"
+                     ],
+    "category":  "distribution",
+    "buildVisibility":  "shown",
+    "shownPlanets":  [
+                         "serpulo"
+                     ],
+    "name":  "Armored Uranium Conveyor",
+    "description":  "Armored conveyor made with uranium-238. Slower than panel conveyors, but protects the items on it."
+}

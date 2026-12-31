@@ -48,6 +48,11 @@ public class DushnoOverrides{
             );
         }
 
+        // Vanilla T3-T5 reconstructors: thorium in build costs -> uranium (T3: U-238, T4/T5: U-235).
+        replaceRequirement(Blocks.multiplicativeReconstructor, Items.thorium, DushnoItems.uranium238);
+        replaceRequirement(Blocks.exponentialReconstructor, Items.thorium, DushnoItems.uranium235);
+        replaceRequirement(Blocks.tetrativeReconstructor, Items.thorium, DushnoItems.uranium235);
+
         // Vanilla Phase Weaver: consumes uranium-235 instead of thorium; build cost thorium -> uranium-238.
         for(Consume cons : Blocks.phaseWeaver.consumers){
             if(cons instanceof ConsumeItems){

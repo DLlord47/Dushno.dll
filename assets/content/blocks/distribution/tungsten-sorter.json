@@ -1,0 +1,17 @@
+{
+    "type":  "Sorter",
+    "name":  "Tungsten Sorter",
+    "description":  "Stronger than the standard Sorter.",
+    "health":  200,
+    "buildCostMultiplier":  3,
+    "requirements":  [
+                         "copper/2",
+                         "lead/2",
+                         "tungsten/2"
+                     ],
+    "category":  "distribution",
+    "buildVisibility":  "shown",
+    "shownPlanets":  [
+                         "serpulo"
+                     ]
+}

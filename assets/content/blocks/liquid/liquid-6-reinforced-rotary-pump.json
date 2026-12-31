@@ -10,26 +10,11 @@
                      "power":  0.45
                  },
     "requirements":  [
-                         {
-                             "item":  "copper",
-                             "amount":  70
-                         },
-                         {
-                             "item":  "metaglass",
-                             "amount":  50
-                         },
-                         {
-                             "item":  "titanium",
-                             "amount":  35
-                         },
-                         {
-                             "item":  "silicon",
-                             "amount":  20
-                         },
-                         {
-                             "item":  "thorium",
-                             "amount":  25
-                         }
+                         "copper/70",
+                         "metaglass/50",
+                         "titanium/35",
+                         "silicon/20",
+                         "tungsten/25"
                      ],
     "category":  "liquid",
     "buildVisibility":  "shown",

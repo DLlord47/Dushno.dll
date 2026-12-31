@@ -1,0 +1,18 @@
+{
+    "type":  "Conduit",
+    "name":  "Tungsten Conduit",
+    "description":  "Stronger than the Pulse Conduit.",
+    "health":  140,
+    "liquidCapacity":  16,
+    "liquidPressure":  1.025,
+    "requirements":  [
+                         "graphite/1",
+                         "metaglass/2",
+                         "tungsten/2"
+                     ],
+    "category":  "liquid",
+    "buildVisibility":  "shown",
+    "shownPlanets":  [
+                         "serpulo"
+                     ]
+}

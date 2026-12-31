@@ -1,0 +1,17 @@
+{
+    "type":  "Pump",
+    "name":  "Tungsten Pump",
+    "description":  "Stronger and faster than the Mechanical Pump.",
+    "health":  80,
+    "pumpAmount":  0.1666667,
+    "requirements":  [
+                         "copper/15",
+                         "metaglass/10",
+                         "tungsten/10"
+                     ],
+    "category":  "liquid",
+    "buildVisibility":  "shown",
+    "shownPlanets":  [
+                         "serpulo"
+                     ]
+}

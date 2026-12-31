@@ -1,7 +1,7 @@
 {
     "type":  "Junction",
     "name":  "Surge Junction",
-    "description":  "Stronger and faster than the Thorium Junction.",
+    "description":  "Stronger and faster than the Tungsten Junction.",
     "health":  225,
     "buildCostMultiplier":  6,
     "speed":  11,

@@ -108,23 +108,35 @@
 | Uprise (`uprise`) | Cu 2200, Pb 1200, Ti 1200, Si 900, Pl 600, Su 500, Ph 250, W 300 |
 | Divinity Core (`divinity-core`) | Cu 1000, Pb 800, Ti 600, Pl 500, Ph 400, W 300, SC 200, Pu 100 |
 
-## Изменённая старая логистика (до этапа композитов)
+## Логистика (после переработки ториевых блоков)
 
 | Блок | Стоимость |
 |---|---|
 | Armored Copper Conveyor | Cu 4, Pb 4 |
 | Unarmored Conveyor | Gr 2, Ti 2 |
-| Thorium Conveyor | Gr 2, Ti 3, Th 2 |
-| Glass Conveyor (33) | Pb 4, RG 4, CPanel 2 |
-| Surge Alloy Conveyor (44) | Ti 4, Su 4, TSh 2 |
-| Armored Surge Alloy Conveyor (44) | Ti 6, Su 6, TSh 3 |
-| Uranium Conveyor (`uranium-conveyor`) | Si 3, Pl 2, U-238 1 |
-| Surge Alloy Rail (`surge-alloy-rail`) | Si 4, Pl 4, Ti 2, Su 2 |
+| Armored Uranium Conveyor (`armored-uranium-conveyor`, бывш. armored-thorium) | Gr 2, Ti 3, U-238 5 |
+| Tungsten Conveyor (`tungsten-conveyor`, 22, бывш. thorium-conveyor) | Gr 2, Ti 3, W 3 |
+| Plate Conveyor (`plate-conveyor`, 33, бывш. glass-conveyor) | Pb 2, RG 2, CP 2 |
+| Panel Conveyor (`panel-conveyor`, 44, бывш. surge-alloy-conveyor) | CPanel 2, CF 2, TSh 1 |
+| Armored Panel Conveyor (`armored-panel-conveyor`, 44, бывш. armored-surge-alloy) | CPanel 3, CF 2, TSh 2 |
+| Plate Stack Conveyor (`plate-stack-conveyor`, пачка 20, скорость 5/60) | Si 2, CP 2, RG 1 |
+| Panel Stack Conveyor (`panel-stack-conveyor`, пачка 30, скорость 6/60) | Si 4, CPanel 2, CF 2, TSh 1 |
+| Singularity Stack Conveyor (`singularity-stack-conveyor`, пачка 50, скорость 6/60; заглушка до эндгейм-материала) | Si 6, SC 3, W 2, RS 1 |
+| Tungsten Router / Junction | Cu 3 / W 3; Cu 2 / W 2 |
+| Tungsten Sorter / Inverted Sorter | Cu 2, Pb 2, W 2 |
+| Tungsten Overflow Gate / Underflow Gate | Cu 4, Pb 2, W 3 |
+| Tungsten Distributor | Cu 4, Pb 4, W 4 |
+| Tungsten Unloader | Si 50, W 75 |
+| Tungsten Bridge (`tungsten-bridge`) | Si 8, Pb 8, W 4 |
+| Tungsten Conduit (`liquid-10-tungsten-conduit`) | Gr 1, Mg 2, W 2 |
+| Armored Tungsten Conduit (`liquid-15-armored-tungsten-conduit`) | Gr 2, Mg 4, W 2 |
+| Tungsten Pump (`liquid-5-tungsten-pump`) | Cu 15, Mg 10, W 10 |
 | Uranium Bridge (`uranium-bridge`) | Si 12, Pl 6, U-238 8 |
-| Thorium Bridge (`thorium-bridge`) | Si 10, Pb 10, U-238 8 |
 | Uranium Bridge Conduit (`uranium-bridge-conduit`) | Mg 8, Gr 6, U-238 4 |
 
-Остальные старые блоки логистики (ториевые роутеры/сортировщики/ворота/жидкостные блоки, `quant-conveyor`, `liquid-*` и т.д.) пока сохраняют прежние цены и будут пересмотрены вместе с композитами для конвейеров (22/33/44, пачки 20/30/50).
+- В `quant-conveyor` и остальных жидкостных блоках (`liquid-6-reinforced-rotary-pump`, `liquid-7-reinforced-impulse-pump`, `liquid-armored-*`) торий в требованиях заменён на вольфрам (количества прежние).
+- **Стаковые конвейеры:** бывшие `uranium-conveyor`, `surge-alloy-rail`, `tungsten-conveyor` (StackConveyor) переделаны в `plate-stack-conveyor` (проводящая пластина, пачка 20), `panel-stack-conveyor` (проводящая панель, пачка 30) и `singularity-stack-conveyor` (пачка 50, заглушка на существующих эндгейм-материалах — SC/W/RS). Для третьего предлагается будущий эндгейм-композит «Сингулярит» / «Singularite» (пока не добавлен; заменить им часть рецепта, когда материал будет придуман).
+- Текстуры переименованных блоков — временные (переименованные старые спрайты), пользователь заменит позже.
 
 ## Проверка зависимостей
 

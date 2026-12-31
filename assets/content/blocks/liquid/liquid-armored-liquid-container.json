@@ -6,18 +6,9 @@
     "size":  2,
     "liquidCapacity":  2100,
     "requirements":  [
-                         {
-                             "item":  "titanium",
-                             "amount":  10
-                         },
-                         {
-                             "item":  "metaglass",
-                             "amount":  15
-                         },
-                         {
-                             "item":  "thorium",
-                             "amount":  10
-                         }
+                         "titanium/10",
+                         "metaglass/15",
+                         "tungsten/10"
                      ],
     "category":  "liquid",
     "buildVisibility":  "shown",

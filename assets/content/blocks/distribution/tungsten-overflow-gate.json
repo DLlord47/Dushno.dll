@@ -1,0 +1,18 @@
+{
+    "type":  "OverflowGate",
+    "name":  "Tungsten Overflow Gate",
+    "description":  "Stronger than the standard Overflow Gate.",
+    "health":  200,
+    "inverted":  false,
+    "buildCostMultiplier":  3,
+    "requirements":  [
+                         "copper/4",
+                         "lead/2",
+                         "tungsten/3"
+                     ],
+    "category":  "distribution",
+    "buildVisibility":  "shown",
+    "shownPlanets":  [
+                         "serpulo"
+                     ]
+}

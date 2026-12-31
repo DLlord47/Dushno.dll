@@ -1,15 +1,15 @@
 {
     "type":  "Conveyor",
-    "name":  "Thorium Conveyor",
+    "name":  "Tungsten Conveyor",
     "description":  "Faster than a Titanium Conveyor.",
     "health":  95,
     "speed":  0.16,
     "displayedSpeed":  22,
-    "requirements": [
-        "graphite/2",
-        "titanium/3",
-        "thorium/2"
-    ],
+    "requirements":  [
+                         "graphite/2",
+                         "titanium/3",
+                         "tungsten/3"
+                     ],
     "category":  "distribution",
     "buildVisibility":  "shown",
     "shownPlanets":  [

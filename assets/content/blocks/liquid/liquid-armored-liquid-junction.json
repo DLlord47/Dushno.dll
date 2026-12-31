@@ -4,18 +4,9 @@
     "description":  "Stronger than the standard Liquid Junction.",
     "health":  200,
     "requirements":  [
-                         {
-                             "item":  "graphite",
-                             "amount":  2
-                         },
-                         {
-                             "item":  "metaglass",
-                             "amount":  2
-                         },
-                         {
-                             "item":  "thorium",
-                             "amount":  3
-                         }
+                         "graphite/2",
+                         "metaglass/2",
+                         "tungsten/3"
                      ],
     "category":  "liquid",
     "buildVisibility":  "shown",

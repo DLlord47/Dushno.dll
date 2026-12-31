@@ -1,0 +1,18 @@
+{
+    "type":  "ArmoredConduit",
+    "name":  "Armored Tungsten Conduit",
+    "description":  "Stronger than the Plated Conduit. Does not accept input from the sides. Does not leak.",
+    "health":  280,
+    "liquidCapacity":  16,
+    "liquidPressure":  1.025,
+    "requirements":  [
+                         "graphite/2",
+                         "metaglass/4",
+                         "tungsten/2"
+                     ],
+    "category":  "liquid",
+    "buildVisibility":  "shown",
+    "shownPlanets":  [
+                         "serpulo"
+                     ]
+}

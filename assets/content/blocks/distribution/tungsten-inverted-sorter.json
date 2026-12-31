@@ -1,0 +1,18 @@
+{
+    "type":  "Sorter",
+    "name":  "Tungsten Inverted Sorter",
+    "description":  "Stronger than the standard Inverted Sorter.",
+    "health":  200,
+    "buildCostMultiplier":  3,
+    "invert":  true,
+    "requirements":  [
+                         "copper/2",
+                         "lead/2",
+                         "tungsten/2"
+                     ],
+    "category":  "distribution",
+    "buildVisibility":  "shown",
+    "shownPlanets":  [
+                         "serpulo"
+                     ]
+}

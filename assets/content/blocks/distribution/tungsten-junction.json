@@ -1,20 +1,14 @@
 {
     "type":  "Junction",
-    "name":  "Thorium Junction",
+    "name":  "Tungsten Junction",
     "description":  "Stronger and faster than the standard Junction.",
     "health":  150,
     "buildCostMultiplier":  6,
     "speed":  24,
     "capacity":  12,
     "requirements":  [
-                         {
-                             "item":  "copper",
-                             "amount":  2
-                         },
-                         {
-                             "item":  "thorium",
-                             "amount":  2
-                         }
+                         "copper/2",
+                         "tungsten/2"
                      ],
     "category":  "distribution",
     "buildVisibility":  "shown",
