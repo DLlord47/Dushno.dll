@@ -114,13 +114,13 @@
 |---|---|
 | Armored Copper Conveyor | Cu 4, Pb 4 |
 | Unarmored Conveyor | Gr 2, Ti 2 |
-| Armored Uranium Conveyor (`armored-uranium-conveyor`, бывш. armored-thorium) | Gr 2, Ti 3, U-238 5 |
+| Armored Tungsten Conveyor (`armored-tungsten-conveyor`, бывш. armored-thorium) | Gr 2, Ti 3, W 5 |
 | Tungsten Conveyor (`tungsten-conveyor`, 22, бывш. thorium-conveyor) | Gr 2, Ti 3, W 3 |
-| Plate Conveyor (`plate-conveyor`, 33, бывш. glass-conveyor) | Pb 2, RG 2, CP 2 |
-| Panel Conveyor (`panel-conveyor`, 44, бывш. surge-alloy-conveyor) | CPanel 2, CF 2, TSh 1 |
-| Armored Panel Conveyor (`armored-panel-conveyor`, 44, бывш. armored-surge-alloy) | CPanel 3, CF 2, TSh 2 |
-| Plate Stack Conveyor (`plate-stack-conveyor`, пачка 20, скорость 5/60) | Si 2, CP 2, RG 1 |
-| Panel Stack Conveyor (`panel-stack-conveyor`, пачка 30, скорость 6/60) | Si 4, CPanel 2, CF 2, TSh 1 |
+| Composite Conveyor (`composite-conveyor`, 33, бывш. glass-conveyor / plate-conveyor) | Pb 2, RG 2, CP 2 |
+| Conductive Rail (`conductive-rail`, 44, бывш. surge-alloy-conveyor / panel-conveyor) | CPanel 2, CF 2, TSh 1 |
+| Armored Conductive Rail (`armored-conductive-rail`, 44, бывш. armored-surge-alloy) | CPanel 3, CF 2, TSh 2 |
+| Composite Stack Conveyor (`composite-stack-conveyor`, пачка 20, скорость 5/60) | Si 2, CP 2, RG 1 |
+| Conductive Rail Stack (`conductive-rail-stack`, пачка 30, скорость 6/60) | Si 4, CPanel 2, CF 2, TSh 1 |
 | Singularity Stack Conveyor (`singularity-stack-conveyor`, пачка 50, скорость 6/60; заглушка до эндгейм-материала) | Si 6, SC 3, W 2, RS 1 |
 | Tungsten Router / Junction | Cu 3 / W 3; Cu 2 / W 2 |
 | Tungsten Sorter / Inverted Sorter | Cu 2, Pb 2, W 2 |
@@ -135,8 +135,9 @@
 | Uranium Bridge Conduit (`uranium-bridge-conduit`) | Mg 8, Gr 6, U-238 4 |
 
 - В `quant-conveyor` и остальных жидкостных блоках (`liquid-6-reinforced-rotary-pump`, `liquid-7-reinforced-impulse-pump`, `liquid-armored-*`) торий в требованиях заменён на вольфрам (количества прежние).
-- **Стаковые конвейеры:** бывшие `uranium-conveyor`, `surge-alloy-rail`, `tungsten-conveyor` (StackConveyor) переделаны в `plate-stack-conveyor` (проводящая пластина, пачка 20), `panel-stack-conveyor` (проводящая панель, пачка 30) и `singularity-stack-conveyor` (пачка 50, заглушка на существующих эндгейм-материалах — SC/W/RS). Для третьего предлагается будущий эндгейм-композит «Сингулярит» / «Singularite» (пока не добавлен; заменить им часть рецепта, когда материал будет придуман).
-- Текстуры переименованных блоков — временные (переименованные старые спрайты), пользователь заменит позже.
+- **Стаковые конвейеры:** бывшие `uranium-conveyor`, `surge-alloy-rail`, `tungsten-conveyor` (StackConveyor) переделаны в `composite-stack-conveyor` (проводящая пластина, пачка 20), `conductive-rail-stack` (проводящая панель, пачка 30) и `singularity-stack-conveyor` (пачка 50, заглушка на существующих эндгейм-материалах — SC/W/RS). Для третьего предлагается будущий эндгейм-композит «Сингулярит» / «Singularite» (пока не добавлен; заменить им часть рецепта, когда материал будет придуман).
+- **Ванильный бронированный конвейер** (`armored-conveyor`): торий в стоимости постройки заменён на уран-238 (`DushnoOverrides`).
+- Текстуры: новые спрайты пользователя применены для `armored-conductive-rail` (`panel_arm_conv00..20`), `armored-tungsten-conveyor` (`tungsten_dist00..20`), `tungsten-bridge` (`tungsten_dist21..24`), `tungsten-conveyor` (`tungsten_dist25..52` — 28 кадров v160) и `conductive-rail-stack` (`rail0..5`). Остальные переименованные блоки пока используют старые спрайты.
 
 ## Проверка зависимостей
 

@@ -1,0 +1,18 @@
+{
+    "type": "ArmoredConveyor",
+    "health": 250,
+    "speed": 0.16,
+    "displayedSpeed": 22,
+    "requirements": [
+        "graphite/2",
+        "titanium/3",
+        "tungsten/5"
+    ],
+    "category": "distribution",
+    "buildVisibility": "shown",
+    "shownPlanets": [
+        "serpulo"
+    ],
+    "name": "Armored Tungsten Conveyor",
+    "description": "Armored conveyor made of tungsten. Slower than conductive rails, but protects the items on it."
+}

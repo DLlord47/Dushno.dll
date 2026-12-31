@@ -455,6 +455,24 @@
   - `tungsten-conveyor` (старый StackConveyor) → `singularity-stack-conveyor`: пачка 50, скорость 6/60, заглушка Si 6, SC 3, W 2, RS 1. Отдельный эндгейм-материал не добавлялся (рабочее название для будущего — «Сингулярит» / Singularite); спрайты переименованы, старые `tungsten-conveyor*`-спрайты StackConveyor освободили имена для нового обычного вольфрамового конвейера.
 - `docs/balance.md` обновлён (раздел логистики). Сборка: `BUILD OK`, jar 3 028 322 байт; headless-тест: `1 mods loaded`, ошибок нет.
 
+## Правки 24: ванильный бронированный конвейер, переименование конвейеров, новые спрайты
+
+- **Ванильный бронированный конвейер** (`Blocks.armoredConveyor`): в `DushnoOverrides` торий 1 в стоимости постройки заменён на `dushno-uranium-238 1`. Наш бывший `armored-uranium-conveyor` — это **бронированный вольфрамовый** конвейер: `armored-tungsten-conveyor` (Gr 2, Ti 3, W 5).
+- **Переименования по просьбе пользователя:**
+  - `plate-conveyor` → `composite-conveyor` («Композитный конвейер» / Composite Conveyor);
+  - `panel-conveyor` → `conductive-rail` («Проводящая рельса» / Conductive Rail);
+  - `armored-panel-conveyor` → `armored-conductive-rail` («Бронированная проводящая рельса» / Armored Conductive Rail);
+  - `plate-stack-conveyor` → `composite-stack-conveyor` («Композитный пачковый конвейер» / Composite Stack Conveyor);
+  - `panel-stack-conveyor` → `conductive-rail-stack` («Проводящая пачковая рельса» / Conductive Rail Stack);
+  - `singularity-stack-conveyor` оставлен как есть.
+  - JSON-файлы, спрайты (переименованы) и ключи RU/EN обновлены.
+- **Применены новые спрайты из `D:\Downloads\спрайты`:**
+  - `panel_arm_conv.zip` (00 → иконка, 01..20 → `-0-0..-4-3`) → `armored-conductive-rail`;
+  - `tungst_dist.zip`: 00 → иконка + 01..20 → `-0-0..-4-3` для `armored-tungsten-conveyor`; 21..24 → `tungsten-bridge` (база, `-arrow`, `-bridge`, `-end`); 25..52 (7×4 кадров) → `tungsten-conveyor-0-0..-6-3`;
+  - `rail.zip`: rail0→`-2`, rail1→база `.png`, rail2→`-0`, rail3→`-1`, rail4→`-stack`, rail5→`-edge` для `conductive-rail-stack` (StackConveyor).
+  - Спрайты роутеров/сортировщиков/стыков/ворот/разгрузчика/дистрибьютора и `composite-conveyor`/`conductive-rail` (обычных) остаются старыми переименованными — пользователь доделает позже.
+- Сборка: `BUILD OK`, jar 3 048 007 байт; headless-тест: `1 mods loaded`, ошибок нет.
+
 ## Открытые вопросы
 
 Подробная инвентаризация источников — в `docs/sources.md` (§6 — ответы и что осталось).

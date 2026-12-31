@@ -1,0 +1,18 @@
+{
+    "type": "Conveyor",
+    "health": 10,
+    "speed": 0.24,
+    "displayedSpeed": 33,
+    "requirements": [
+        "lead/2",
+        "dushno-reinforced-glass/2",
+        "dushno-conductive-plate/2"
+    ],
+    "category": "distribution",
+    "buildVisibility": "shown",
+    "shownPlanets": [
+        "serpulo"
+    ],
+    "name": "Composite Conveyor",
+    "description": "Fast conveyor made from conductive plates and reinforced glass."
+}

@@ -1,0 +1,18 @@
+{
+    "type": "Conveyor",
+    "health": 130,
+    "speed": 0.34,
+    "displayedSpeed": 44,
+    "requirements": [
+        "dushno-conductive-panel/2",
+        "dushno-carbon-fiber/2",
+        "dushno-thermoshield/1"
+    ],
+    "category": "distribution",
+    "buildVisibility": "shown",
+    "shownPlanets": [
+        "serpulo"
+    ],
+    "name": "Conductive Rail",
+    "description": "Very fast rail made from conductive panels, carbon fiber and thermoshield."
+}

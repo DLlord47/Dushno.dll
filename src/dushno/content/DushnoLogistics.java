@@ -13,7 +13,7 @@ import dushno.world.blocks.distribution.StackBridge;
 /** Java logistics blocks ported from the old mod; starium / starium-alloy recipes became uranium ones. */
 public class DushnoLogistics{
     public static Unloader microUnloader, layeredUnloader;
-    public static StackConveyor plateStackConveyor, panelStackConveyor, singularityStackConveyor;
+    public static StackConveyor compositeStackConveyor, conductiveRailStack, singularityStackConveyor;
     public static StackBridge plastaniumBridge, uraniumBridge, surgeRailBridge;
     public static BufferedItemBridge titaniumBridge;
     public static CustomItemBridge tungstenBridge;
@@ -30,14 +30,14 @@ public class DushnoLogistics{
 
         // Stack conveyors: two conductive-composite tiers + one placeholder endgame tier
         // (dedicated endgame material is not added yet; existing endgame materials are used as a placeholder).
-        plateStackConveyor = new StackConveyor("plate-stack-conveyor"){{
+        compositeStackConveyor = new StackConveyor("composite-stack-conveyor"){{
             requirements(Category.distribution, BuildVisibility.shown, ItemStack.with(Items.silicon, 2, DushnoItems.conductivePlate, 2, DushnoItems.reinforcedGlass, 1));
             shownPlanets.add(Planets.serpulo);
             speed = 5f / 60f;
             itemCapacity = 20;
             health = 105;
         }};
-        panelStackConveyor = new StackConveyor("panel-stack-conveyor"){{
+        conductiveRailStack = new StackConveyor("conductive-rail-stack"){{
             requirements(Category.distribution, BuildVisibility.shown, ItemStack.with(Items.silicon, 4, DushnoItems.conductivePanel, 2, DushnoItems.carbonFiber, 2, DushnoItems.thermoshield, 1));
             shownPlanets.add(Planets.serpulo);
             speed = 6f / 60f;

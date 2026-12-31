@@ -48,6 +48,9 @@ public class DushnoOverrides{
             );
         }
 
+        // Vanilla armored conveyor: thorium -> uranium-238 in build cost.
+        replaceRequirement(Blocks.armoredConveyor, Items.thorium, DushnoItems.uranium238);
+
         // Vanilla T3-T5 reconstructors: thorium in build costs -> uranium (T3: U-238, T4/T5: U-235).
         replaceRequirement(Blocks.multiplicativeReconstructor, Items.thorium, DushnoItems.uranium238);
         replaceRequirement(Blocks.exponentialReconstructor, Items.thorium, DushnoItems.uranium235);
