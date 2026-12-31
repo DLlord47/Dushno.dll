@@ -53,14 +53,17 @@
                  ],
     "category":  "units",
     "requirements": [
-        "copper/500",
-        "lead/400",
-        "titanium/350",
-        "plastanium/250",
-        "phase-fabric/200",
-        "tungsten/120",
-        "dushno-superconductor/100",
-        "dushno-uranium-235/80"
+        "copper/5000",
+        "lead/4000",
+        "titanium/3500",
+        "silicon/3000",
+        "dushno-aluminium-alloy/1200",
+        "plastanium/2000",
+        "surge-alloy/1800",
+        "phase-fabric/900",
+        "tungsten/1000",
+        "dushno-superconductor/600",
+        "dushno-uranium-235/500"
     ],
     "buildVisibility":  "shown",
     "shownPlanets":  [

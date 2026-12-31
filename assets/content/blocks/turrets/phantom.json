@@ -204,13 +204,14 @@
                          "serpulo"
                      ],
     "requirements": [
-        "copper/200",
-        "lead/150",
-        "titanium/150",
-        "silicon/120",
-        "plastanium/100",
-        "surge-alloy/80",
-        "phase-fabric/50",
-        "dushno-uranium-238/60"
+        "copper/1200",
+        "graphite/350",
+        "titanium/700",
+        "silicon/500",
+        "plastanium/350",
+        "surge-alloy/300",
+        "phase-fabric/80",
+        "dushno-uranium-238/150",
+        "tungsten/100"
     ]
 }

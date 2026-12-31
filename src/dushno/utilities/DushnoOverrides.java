@@ -37,8 +37,16 @@ public class DushnoOverrides{
             );
         }
 
-        // Vanilla Surge Smelter: thorium is an endgame resource, so replace thorium in its build cost with titanium.
-        replaceRequirement(Blocks.surgeSmelter, Items.thorium, Items.titanium);
+        // Vanilla Surge Smelter: thorium is an endgame resource. Replace its build cost:
+        // silicon 80, lead 80, plastanium 40 (instead of titanium) and aluminium alloy 50.
+        if(Blocks.surgeSmelter != null){
+            Blocks.surgeSmelter.requirements = ItemStack.with(
+                Items.silicon, 80,
+                Items.lead, 80,
+                Items.plastanium, 40,
+                DushnoItems.aluminiumAlloy, 50
+            );
+        }
 
         // Vanilla Phase Weaver: consumes uranium-235 instead of thorium; build cost thorium -> uranium-238.
         for(Consume cons : Blocks.phaseWeaver.consumers){

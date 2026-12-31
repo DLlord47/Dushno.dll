@@ -88,11 +88,13 @@
                          "serpulo"
                      ],
     "requirements": [
-        "copper/180",
-        "lead/150",
-        "titanium/120",
-        "silicon/100",
-        "plastanium/80",
-        "surge-alloy/60"
+        "copper/1000",
+        "lead/600",
+        "metaglass/400",
+        "titanium/600",
+        "silicon/600",
+        "plastanium/300",
+        "surge-alloy/300",
+        "tungsten/150"
     ]
 }
